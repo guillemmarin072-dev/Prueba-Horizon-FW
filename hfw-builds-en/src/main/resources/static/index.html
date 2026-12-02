@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horizon Forbidden West Builds</title>
+  <meta name="description" content="Pick your game phase and class and discover which build to run in Horizon Forbidden West.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"><div class="backdrop-layer"></div><div class="backdrop-layer"></div></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Horizon Forbidden West Builds, home">Horizon Forbidden West Builds</a>
+    <a class="source" href="https://game8.co/games/Horizon-Forbidden-West/archives/368745" target="_blank" rel="noopener">Data from the Game8 guide</a>
+  </header>
+
+  <main>
+    <section class="picker" aria-labelledby="picker-title">
+      <div class="picker-intro">
+        <h1 id="picker-title">Pick your phase and your class and we'll show you the build</h1>
+        <p>Tell us where you are in the story and which class you want to play. You'll see the full build with gear, skills and Valor Surge.</p>
+      </div>
+
+      <fieldset class="field">
+        <legend>Where are you in the game?</legend>
+        <div class="segmented" id="phases" role="group" aria-label="Game phase"></div>
+        <p class="hint" id="phase-hint"></p>
+      </fieldset>
+
+      <div class="class-step" id="class-step">
+        <h2 class="step-title" id="class-title" tabindex="-1">Which class do you want to play?</h2>
+        <ul class="class-list" id="classes"></ul>
+      </div>
+    </section>
+
+    <section class="build" id="build" aria-labelledby="build-title" hidden></section>
+
+    <section class="surges" aria-labelledby="surges-title">
+      <div class="band band-surges">
+        <h2 id="surges-title">Valor Surges by tier</h2>
+        <p class="lead">Game8 ranking, best to worst. Each Valor Surge is unlocked in its class tree.</p>
+      </div>
+      <div class="surge-grid" id="surges"></div>
+    </section>
+
+    <section class="gear" aria-labelledby="gear-title">
+      <div class="band band-gear">
+        <h2 id="gear-title">All gear</h2>
+        <p class="lead">Weapons and outfits from the base game, the Arena, New Game+ and Burning Shores. Open an item to see its stats.</p>
+      </div>
+      <div class="gear-filters" id="gear-filters"></div>
+      <p class="gear-count" id="gear-count" aria-live="polite"></p>
+      <div class="gear-list" id="gear-list"></div>
+      <p class="ranking-empty" id="gear-empty" hidden>No item matches those filters.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Fan project, not affiliated with Guerrilla or Sony. The background illustrations are from the official artbook and belong to Guerrilla and Sony Interactive Entertainment.<span id="data-source"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
