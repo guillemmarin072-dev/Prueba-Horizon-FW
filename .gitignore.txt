@@ -1,0 +1,14 @@
+# Compilación
+out/
+*.class
+*.jar
+
+# Editores y sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Registros
+*.log
