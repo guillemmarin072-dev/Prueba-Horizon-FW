@@ -71,7 +71,6 @@ Al arrancar se valida el archivo; si falta un objeto o una habilidad, el error d
 `hfw-data.json: late: objeto desconocido 'Nombre mal escrito'`). Ejecuta `./test.sh` después de editar.
 
 ## Notas
-- La guía de Game8 es de marzo de 2022: no recoge cambios posteriores ni el DLC Burning Shores.
 - Textos descriptivos reescritos en español; nombres de objetos, habilidades y mejoras en inglés, salvo los datos extraídos del juego (materiales y habilidades de armaduras), que están en español.
 - Los tipos de las armas legendarias (p. ej. *Forgefall* = Sharpshot Bow) se contrastaron con PowerPyx, porque en la página de legendarios de Game8 no aparecían sus stats.
 
@@ -89,7 +88,7 @@ Las ilustraciones pertenecen a Guerrilla y Sony Interactive Entertainment y se u
 
 ## Datos extraídos del juego
 
-Los stats de las armas a distancia (96 armas) salen de los archivos del juego, leídos con Odradek (`odradek export`), no de wikis:
+Los stats de las armas a distancia (112 armas) salen de los archivos del juego, leídos con Odradek (`odradek export`):
 
 - `stats`: perks del arma al nivel 5; `baseStats`: perks al comprarla (nivel 0).
 - `upgrades`: por cada nivel de mejora, los perks nuevos, si desbloquea el disparo potenciado y la lista de materiales (`cost`).
@@ -97,7 +96,6 @@ Los stats de las armas a distancia (96 armas) salen de los archivos del juego, l
 - `sellValue`: valor de venta en fragmentos de metal.
 
 Se comprobó contra capturas del juego (La Forja Explosiva e Ira de Iriv al nivel 5): los porcentajes coinciden.
-Las armas cuerpo a cuerpo (lanzas) se ignoran a propósito.
 
 ## Lista de equipo y ficha del objeto
 
