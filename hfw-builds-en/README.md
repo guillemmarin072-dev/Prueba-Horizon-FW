@@ -1,5 +1,3 @@
-[🇪🇸 Español](../README.md) · 🇬🇧 English
-
 # Horizon Forbidden West Builds (Java, no database) — English version
 
 A website that recommends a **class and build** for Horizon Forbidden West depending on the game phase you pick.
@@ -7,7 +5,7 @@ The data comes from Game8's *Best Builds Guide* and lives in a JSON file inside 
 **no database, no Maven, no libraries to download.** Just the JDK.
 
 - 6 classes (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 phases (early, mid, late, post-game, NG+ & DLC) = **30 builds**
-- Catalog of **162 items** (113 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
+- Catalog of **163 items** (114 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
 - The "NG+ & DLC" phase contains custom builds made from my own stats; the other four come from Game8
 - You pick a phase and a class, and the page walks you step by step to the full build.
 
@@ -32,7 +30,7 @@ java -jar hfw-builds.jar
 ```bash
 ./test.sh           # Windows: test.bat
 ```
-They check the JSON reader, data validation, the recommender and the whole API (they start the server and query it over HTTP).
+They check the JSON reader, data validation, the recommender, the save reader and the whole API (they start the server and query it over HTTP).
 The test descriptions are still written in Spanish; the data and the UI are in English.
 
 ## Structure
@@ -42,11 +40,12 @@ src/main/java/com/hfw/builds/
   Main.java          JDK HTTP server: REST API + static files
   Catalog.java       loads hfw-data.json into memory and validates every reference
   Recommender.java   class scoring
+  SaveReader.java    reads a game save (.dat) and finds which catalog items it contains
   Model.java         API objects
   Json.java          minimal JSON reader and writer (no libraries)
 src/main/resources/
   hfw-data.json      all the data (builds, items, skills, Valor Surges)
-  static/            index.html, styles.css, app.js
+  static/            index.html, styles.css, app.js, save.js, hfw-uuids.json, img/
 src/test/java/com/hfw/builds/SelfTest.java
 ```
 
@@ -56,6 +55,7 @@ src/test/java/com/hfw/builds/SelfTest.java
 - `GET /api/builds/{class}/{phase}` · build detail
 - `GET /api/items?category=&rarity=&origin=&q=` · gear catalog (optional filters; `q` searches the name)
 - `GET /api/valor-surges` · the 12 Valor Surges with their tier
+- `GET /api/save` · reads the latest game save on this PC and returns the names of the catalog items it contains (404 `no-save` if none)
 
 Codes: phases `early`, `mid`, `late`, `post`, `ngplus`; styles `ranged`, `melee`, `stealth`, `traps`, `machines`, `defensive`;
 classes `hunter`, `warrior`, `survivor`, `machine-master`, `infiltrator`, `trapper`.
@@ -70,28 +70,38 @@ Edit `src/main/resources/hfw-data.json` and restart. Structure:
   `skillNote` (optional) and `valor` as a list of `[name, isPrimary]`
 - `classStyles`: each class's 0-3 affinity with each style. This is my own judgement, not Game8's.
 
-The file is validated on startup; if an item or a skill is missing, the error says which one (for example
-`hfw-data.json: late: unknown item 'Misspelled name'`). Run `./test.sh` after editing.
+The file is validated on startup; if an item or a skill is missing, the error says which one. Run `./test.sh` after editing.
+If you add an item that exists in the game, also add its UUIDs to `static/hfw-uuids.json` so the save reader can find it.
+
+## My save (save-file reader)
+
+The page can read your Horizon Forbidden West save and mark which weapons and outfits you own, which build you can assemble now and what is missing.
+
+- **How it works:** the save (`.dat`) is not encrypted and stores the UUID of every object the game knows about. `static/hfw-uuids.json` links each catalog item to its UUIDs and the page searches for them inside the file.
+- **Java version (on your PC):** when the web opens it reads the most recent save from `Documents\Horizon Forbidden West Complete Edition\<id>\` (or `Horizon Forbidden West`) by itself. Another folder: `HFW_SAVE_DIR=path`.
+- **Static version (GitHub Pages):** "Upload my save (.dat)" button. The file is read in your browser and is never uploaded to a server.
+- Use `quicksave`, `autosave`, `courtesysave` or `manualsave`, never `profile.dat`.
+- Limits: it detects which items appear in the save, not their upgrade level. Spears and the items without game data are left out.
 
 ## Notes
-- Descriptive texts are translated into English; item, skill and upgrade names are the game's English names. Game-extracted data (materials and outfit skills) also uses English names; a few that could not be resolved from the files were translated by hand and should be verified in-game: Sturdy Plate, Tracking Burrower Circulator, Hunting Medal, Champion's Gift, Food Duration, Mounted Defense, Resilient Trapper, Elemental Spear, Drop Shield Capacity.
+- The Game8 guide dates from March 2022: it does not cover later changes or the Burning Shores DLC.
+- Descriptive texts are translated into English; item, skill and upgrade names are the game's English names. A few material and skill names could not be resolved from the files and were translated by hand, so verify them in-game: Sturdy Plate, Tracking Burrower Circulator, Hunting Medal, Champion's Gift, Food Duration, Mounted Defense, Resilient Trapper, Elemental Spear, Drop Shield Capacity.
 - The types of the legendary weapons (e.g. *Forgefall* = Sharpshot Bow) were cross-checked with PowerPyx, because Game8's legendaries page did not show their stats.
 
 ## Background with artbook art
 
-The page is dark only. The background cross-fades according to the chosen phase, and each build's header uses its class illustration. The 13 WebP images (~2.3 MB) are in `src/main/resources/static/img/`:
+The page is dark only. The background cross-fades according to the chosen phase, and each build's header uses its class illustration. The 13 WebP images are in `src/main/resources/static/img/`:
 
 - Phases: `phase-early|mid|late|post|ngplus.webp`
 - Classes: `class-hunter|warrior|survivor|machine-master|infiltrator|trapper.webp`
 - Bands: `band-surges.webp`, `band-gear.webp`
 
 To change an image, replace the file with another WebP of the same name. `SelfTest` checks that every referenced `img/*.webp` exists and is served as `image/webp`.
-
 The illustrations belong to Guerrilla and Sony Interactive Entertainment and are used for fan / personal use only.
 
 ## Data extracted from the game
 
-The stats of the ranged weapons (96 weapons) come from the game files, read with Odradek (`odradek export`), not from wikis:
+The stats of the ranged weapons come from the game files, read with Odradek (`odradek export`), not from wikis:
 
 - `stats`: the weapon's perks at level 5; `baseStats`: perks when bought (level 0).
 - `upgrades`: for each upgrade level, the new perks, whether it unlocks the powered shot, and the list of materials (`cost`).
@@ -107,7 +117,7 @@ Melee weapons (spears) are deliberately ignored.
 
 The final list is grouped by weapon or outfit class and, within each class, from lowest to highest rarity. Clicking an item opens its sheet:
 level selector (0 to 5), perks of that level with bars, and a chart of relative damage per level (the `chart` field in the JSON).
-The image is the weapon icon extracted from the game (`image` in the JSON, `img/items/icono-*.webp`); variants of the same weapon share an icon. Outfits have an icon except 4 (Oseram Artificer, Tenakth High Marshal, Tenakth Reaver and Tenakth Vindicator).
+The image is the weapon icon extracted from the game (`image` in the JSON); variants of the same weapon share an icon. Outfits have an icon except 4 (Oseram Artificer, Tenakth High Marshal, Tenakth Reaver and Tenakth Vindicator).
 
 ## Cart
 
@@ -118,11 +128,11 @@ It is saved in the browser (`localStorage`); if the browser does not allow it, t
 ## Outfits (game data)
 The 45 upgradeable outfits include per-level upgrades (skills and materials) and a skill-level chart extracted from the game (`chart.unit = "level"`). Resistances still come from Game8 / screenshots (`baseStats` / `stats`).
 
-## Updates
+## Static web (GitHub Pages)
 
-Version with every item added, or at least every one that can be exported with Odradek.
+The `docs/` folder holds the same web without the Java server: `static-api.js` answers in the browser what `/api/*` used to answer, from `hfw-data.json`. Each version lives in `docs/es/` and `docs/en/`.
 
 ## Credits
 
-- The game data (stats, upgrades, costs and icons) was extracted with [Odradek](https://github.com/ShadelessFox/odradek), by **[ShadelessFox](https://github.com/ShadelessFox)**.
+- The game data (stats, upgrades, costs and icons) was extracted with [Odradek](https://github.com/ShadelessFox/odradek), by **ShadelessFox**.
 - Horizon Forbidden West, its data, names and artwork belong to Guerrilla and Sony Interactive Entertainment. Fan project, not affiliated with them.

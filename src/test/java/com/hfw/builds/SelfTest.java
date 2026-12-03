@@ -34,8 +34,66 @@ public final class SelfTest {
         catalog();
         recommender();
         api();
+        saves();
         System.out.println(failures == 0 ? "TODO OK (" + checks + " comprobaciones)" : failures + " fallos de " + checks + " comprobaciones");
         System.exit(failures == 0 ? 0 : 1);
+    }
+
+    // ------------------------------------------------------- guardados (.dat)
+    /** Guardado falso: cabecera GGDS + relleno + los UUID de tres objetos reales del catálogo. */
+    private static byte[] fakeSave(int type, String... names) throws Exception {
+        var table = SaveReader.table();
+        java.io.ByteArrayOutputStream payload = new java.io.ByteArrayOutputStream();
+        payload.write(new byte[500]);
+        for (String n : names) {
+            byte[] u = null;
+            for (var list : table.values()) for (var e : list) if (e.name().equals(n)) u = e.uuid();
+            payload.write(u);
+            payload.write(new byte[37]);
+        }
+        byte[] pl = payload.toByteArray();
+        java.nio.ByteBuffer b = java.nio.ByteBuffer.allocate(404 + pl.length + 10).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+        b.put(new byte[]{'G', 'G', 'D', 'S'}).putInt(1).putInt(type).putInt(pl.length).putInt(10);
+        b.position(20); b.put("Test save - Level 1".getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        b.position(404); b.put(pl);
+        return b.array();
+    }
+
+    private static void saves() throws Exception {
+        var table = SaveReader.table();
+        check(table.values().stream().mapToInt(List::size).sum() >= 140, "tabla de UUID con los objetos del catálogo");
+        eq(SaveReader.uuidLE("afe687c9-6915-a44a-a39a-fc63b52ae728")[0], (byte) 0xc9, "UUID: primer campo al revés");
+        byte[] f = fakeSave(121959593, "Forgefall", "Hunter Bow", "Tenakth Skirmisher");
+        eq(SaveReader.scan(f), List.of("Forgefall", "Hunter Bow", "Tenakth Skirmisher"), "scan encuentra los objetos del guardado");
+        eq(SaveReader.title(f), "Test save - Level 1", "título del guardado");
+        boolean threw = false;
+        try { SaveReader.scan(fakeSave(0, "Forgefall")); } catch (IllegalArgumentException e) { threw = true; }
+        check(threw, "profile.dat (tipo 0) se rechaza");
+        threw = false;
+        try { SaveReader.scan(new byte[600]); } catch (IllegalArgumentException e) { threw = true; }
+        check(threw, "un archivo sin cabecera GGDS se rechaza");
+
+        java.nio.file.Path dir = java.nio.file.Files.createTempDirectory("hfwsave");
+        java.nio.file.Path acct = java.nio.file.Files.createDirectory(dir.resolve("12345"));
+        java.nio.file.Files.write(acct.resolve("profile.dat"), fakeSave(0, "Forgefall"));
+        java.nio.file.Files.write(acct.resolve("quicksave0.dat"), fakeSave(121959593, "Hunter Bow"));
+        System.setProperty("hfw.saveDir", dir.toString());
+        HttpServer server = Main.start(0);
+        port = server.getAddress().getPort();
+        try {
+            var r = get("/api/save");
+            eq(r.statusCode(), 200, "/api/save con un guardado");
+            var b = obj(Json.parse(r.body()));
+            eq(b.get("file"), "quicksave0.dat", "/api/save ignora profile.dat");
+            eq(b.get("owned"), List.of("Hunter Bow"), "/api/save devuelve los objetos");
+            System.setProperty("hfw.saveDir", dir.resolve("nada").toString());
+            r = get("/api/save");
+            eq(r.statusCode(), 404, "/api/save sin guardados -> 404");
+            eq(obj(Json.parse(r.body())).get("error"), "no-save", "/api/save sin guardados: código no-save");
+        } finally {
+            server.stop(0);
+            System.clearProperty("hfw.saveDir");
+        }
     }
 
     // ---------------------------------------------------------------- JSON
@@ -77,7 +135,7 @@ public final class SelfTest {
                 check(!b.skills().isEmpty() || b.skillNote() != null, k + ": habilidades o nota");
                 b.items().forEach(i -> used.add(i.name()));
             }
-        eq(c.itemCount(), 162, "objetos en el catálogo");
+        eq(c.itemCount(), 163, "objetos en el catálogo");
         check(used.size() >= 70, "objetos usados por alguna build: " + used.size());
 
         // Catálogo de equipo: orígenes, tipos y stats de las capturas
@@ -103,7 +161,7 @@ public final class SelfTest {
         check(c.listItems(null, null, null, "Hammerburst").stream().anyMatch(i -> !i.buyCost().isEmpty()), "coste de compra de Hammerburst");
         eq(blast.sellValue(), 1000, "valor de venta de The Blast Forge");
         check(blast.image() != null && java.nio.file.Files.exists(java.nio.file.Path.of("src/main/resources/static", blast.image())), "la imagen de The Blast Forge existe");
-        eq(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null).count(), 142L, "142 objetos con imagen (97 armas + 45 armaduras)");
+        eq(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null).count(), 143L, "143 objetos con imagen (98 armas + 45 armaduras)");
         check(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null)
             .allMatch(i -> java.nio.file.Files.exists(java.nio.file.Path.of("src/main/resources/static", i.image()))), "todas las imágenes existen en disco");
         Model.Item iriv = c.listItems(null, null, null, "iriv").get(0);
@@ -199,7 +257,7 @@ public final class SelfTest {
                 }
             eq(n, 30, "30 builds servidas");
             var items = obj(Json.parse(get("/api/items").body()));
-            eq(arr(items.get("items")).size(), 162, "/api/items: 162 objetos");
+            eq(arr(items.get("items")).size(), 163, "/api/items: 163 objetos");
             eq(arr(obj(Json.parse(get("/api/items?origin=ngplus").body())).get("items")).size(), 8, "/api/items?origin=ngplus: 8");
             eq(arr(obj(Json.parse(get("/api/items?category=Boltblaster&rarity=Legendary").body())).get("items")).size(), 3, "/api/items: boltblasters legendarios");
             eq(arr(obj(Json.parse(get("/api/items?q=zzzz").body())).get("items")).size(), 0, "/api/items: sin resultados");

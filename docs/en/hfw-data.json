@@ -23722,6 +23722,20 @@
    "stats": [],
    "note": "No screenshot."
   },
+  "Hunter Training Bow": {
+   "category": "Hunter Bow",
+   "rarity": "Uncommon",
+   "howToGet": "Practice weapon from the game; origin unconfirmed",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": null,
+   "stats": [],
+   "note": "Data extracted from the game: this weapon cannot be upgraded and has no perks of its own. Detected in a real save.",
+   "baseStats": [],
+   "upgrades": [],
+   "buyCost": [],
+   "image": "img/items/icono-14386-0.webp"
+  },
   "Quen Marine": {
    "category": "Outfit",
    "rarity": "Legendary",

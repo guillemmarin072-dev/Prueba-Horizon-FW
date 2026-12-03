@@ -66,6 +66,7 @@
       }));
     }
     setBackdrop(state.phase);
+    if (window.HFWSave) HFWSave.refresh();
     $('phase-hint').textContent = (state.meta.phases.find((p) => p.code === state.phase) || {}).hint || '';
   }
   // Fondo del artbook: una capa por imagen y fundido entre ellas al cambiar de fase.
@@ -105,11 +106,13 @@
 
   // ---------- Detalle de la build ----------
   const rarityClass = (r) => 'r-' + r.replace(' ', '-');
+  const ownTag = (i) => (window.HFWSave && HFWSave.has(i.name) ? h('span', { class: 'own-tag', text: HFWSave.t('owned') }) : null);
   function itemRow(i) {
     return h('li', { class: 'item' },
       h('div', { class: 'item-top' },
         h('span', { class: 'item-name', text: i.name }),
-        h('span', { class: 'rarity ' + rarityClass(i.rarity), text: RARITY_ES[i.rarity] || i.rarity })),
+        h('span', { class: 'rarity ' + rarityClass(i.rarity), text: RARITY_ES[i.rarity] || i.rarity }),
+        ownTag(i)),
       h('span', { class: 'item-cat', text: i.origin && i.origin !== 'base' ? `${kindOf(i)} · ${originOf(i)}` : kindOf(i) }),
       h('span', { class: 'item-how', text: i.howToGet }),
       h('div', { class: 'item-actions' },
@@ -153,7 +156,8 @@
         h('div', { class: 'build-head', style: CLASS_ART[b.classCode] ? `--art:url(${CLASS_ART[b.classCode]})` : null },
           h('div', { class: 'tags' }, h('span', { class: 'tag', text: cls.name }), h('span', { class: 'tag alt', text: 'Fase: ' + phase.name })),
           h('h2', { id: 'build-title', tabindex: '-1', text: b.name }),
-          h('p', { text: b.summary })),
+          h('p', { text: b.summary }),
+          window.HFWSave ? HFWSave.buildLine(b.items) : null),
         h('div', { class: 'build-grid' },
           h('div', {},
             h('div', { class: 'block' }, h('h3', { text: 'Equipo' }),
@@ -187,7 +191,7 @@
   }
 
   // ---------- Catálogo de equipo ----------
-  const gear = { items: [], category: '', rarity: '', origin: '', q: '' };
+  const gear = { items: [], category: '', rarity: '', origin: '', q: '', owned: '' };
   function option(value, label) { return h('option', { value, text: label }); }
   function filterSelect(id, label, options, key) {
     const sel = h('select', { id, onchange: (e) => { gear[key] = e.target.value; renderGearList(); } },
@@ -335,6 +339,7 @@
       h('button', { type: 'button', class: 'gear-card', onclick: () => openItem(i) },
         h('span', { class: 'item-name', text: i.name }),
         h('span', { class: 'rarity ' + rarityClass(i.rarity), text: RARITY_ES[i.rarity] || i.rarity }),
+        ownTag(i),
         h('span', { class: 'item-cat', text: originOf(i) }),
         maxLevelOf(i) ? h('span', { class: 'card-tag', text: `${maxLevelOf(i)} niveles` }) : null),
       pinButton(i, false));
@@ -342,7 +347,8 @@
   function renderGearList() {
     const q = gear.q.trim().toLowerCase();
     const shown = gear.items.filter((i) => (!gear.category || i.category === gear.category) && (!gear.rarity || i.rarity === gear.rarity)
-      && (!gear.origin || i.origin === gear.origin) && (!q || i.name.toLowerCase().includes(q)));
+      && (!gear.origin || i.origin === gear.origin) && (!q || i.name.toLowerCase().includes(q))
+      && (!gear.owned || !window.HFWSave || !HFWSave.active() || (gear.owned === 'yes') === HFWSave.has(i.name)));
     $('gear-count').textContent = shown.length === gear.items.length ? `${shown.length} objetos` : `${shown.length} de ${gear.items.length} objetos`;
     const groups = new Map();
     for (const i of shown) {
@@ -475,8 +481,10 @@
           h('input', { id: 'gear-q', type: 'search', autocomplete: 'off', oninput: (e) => { gear.q = e.target.value; renderGearList(); } })),
         filterSelect('gear-cat', 'Tipo', cats.map((c) => [c, CATEGORY_ES[c] || c]), 'category'),
         filterSelect('gear-rar', 'Rareza', rars.map((r) => [r, RARITY_ES[r]]), 'rarity'),
-        filterSelect('gear-org', 'Dónde se consigue', orgs.map((o) => [o, ORIGIN_ES[o]]), 'origin'));
+        filterSelect('gear-org', 'Dónde se consigue', orgs.map((o) => [o, ORIGIN_ES[o]]), 'origin'),
+        window.HFWSave ? filterSelect('gear-own', HFWSave.label(), [['yes', HFWSave.yes()], ['no', HFWSave.no()]], 'owned') : null);
       renderGearList();
+      window.dispatchEvent(new Event('hfwready'));
     } catch (e) { $('gear-count').textContent = e.message; }
   }
 
@@ -487,7 +495,9 @@
       readHash();
       if (!state.meta.phases.some((p) => p.code === state.phase)) state.phase = state.meta.phases[0].code;
       if (!state.meta.classes.some((c) => c.code === state.classCode)) state.classCode = null;
-      $('data-source').textContent = 'Datos incluidos en la aplicación, sin base de datos.';
+      $('data-source').textContent = ' Datos incluidos en la aplicación, sin base de datos.';
+      window.HFWApp = { phase: () => state.phase, meta: () => state.meta, items: () => gear.items, openBuild: async (c) => { state.classCode = c; renderClasses(); await loadBuild(); goTo($('build'), $('build-title')); } };
+      window.addEventListener('hfwsave', () => { if (state.classCode) loadBuild(); renderGearList(); });
       loadCart(); mountCartButton();
       renderPhases(); renderClasses(); renderSurges(); renderGear();
       if (state.classCode) await loadBuild(); else writeHash();

@@ -76,6 +76,12 @@ public final class Main {
                         () -> new ApiException(404, "There is no build for that class and phase."));
             } else if (parts.length == 1 && parts[0].equals("items")) {
                 body = Map.of("items", catalog.listItems(query.get("category"), query.get("rarity"), query.get("origin"), query.get("q")));
+            } else if (parts.length == 1 && parts[0].equals("save")) {
+                // Lee el guardado más reciente del PC. Solo devuelve los nombres de objetos que tienes; nada se envía fuera.
+                SaveReader.Result r = SaveReader.latest(SaveReader.defaultDirs()).orElseThrow(() -> new ApiException(404, "no-save"));
+                Map<String, Object> m = new LinkedHashMap<>();
+                m.put("file", r.file()); m.put("modified", SaveReader.iso(r.modified())); m.put("title", r.title()); m.put("owned", r.owned());
+                body = m;
             } else if (parts.length == 1 && parts[0].equals("valor-surges")) {
                 body = catalog.valorSurges();
             } else {

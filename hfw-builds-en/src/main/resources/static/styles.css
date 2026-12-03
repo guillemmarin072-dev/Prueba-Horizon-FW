@@ -333,3 +333,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .cart-row { grid-template-columns: 48px 1fr auto; }
   .cart-level { grid-column: 1 / -1; }
 }
+
+/* ---- Mi partida (lector de guardados) ---- */
+.mysave { margin: 24px 0; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(var(--bg-rgb), 0.6); }
+.mysave h2 { margin: 0 0 6px; }
+.mysave-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 8px; }
+label.btn { display: inline-flex; align-items: center; }
+.mysave h3 { margin: 18px 0 4px; }
+.rank-list { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 8px; }
+.rank-row .class-row { width: 100%; }
+.rank-row.full .class-row { border-color: var(--amber); }
+.own-tag { font: 600 0.75rem/1 var(--font-body); background: var(--amber-wash); color: var(--amber); padding: 4px 8px; border-radius: 999px; }
+.own-line { margin: 10px 0 0; color: var(--ink-soft); }
+.own-line.full { color: var(--amber); }

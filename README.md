@@ -1,5 +1,3 @@
-🇪🇸 Español · [🇬🇧 English](hfw-builds-en/README.md)
-
 # Builds de Horizon Forbidden West (Java, sin base de datos)
 
 Web que recomienda **clase y build** de Horizon Forbidden West según la fase del juego que elijas.
@@ -7,7 +5,7 @@ Los datos salen de la guía *Best Builds Guide* de Game8 y viven en un archivo J
 **no hace falta base de datos, ni Maven, ni descargar librerías**. Solo el JDK.
 
 - 6 clases (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 fases (inicio, mitad, final, post-juego, NG+ y DLC) = **30 builds**
-- Catálogo de **162 objetos** (113 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
+- Catálogo de **163 objetos** (114 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
 - La fase «NG+ y DLC» son builds propias hechas con mis stats; las otras cuatro salen de Game8
 - Eliges fase y clase, y la página te lleva paso a paso a la build completa.
 
@@ -73,6 +71,7 @@ Al arrancar se valida el archivo; si falta un objeto o una habilidad, el error d
 `hfw-data.json: late: objeto desconocido 'Nombre mal escrito'`). Ejecuta `./test.sh` después de editar.
 
 ## Notas
+- La guía de Game8 es de marzo de 2022: no recoge cambios posteriores ni el DLC Burning Shores.
 - Textos descriptivos reescritos en español; nombres de objetos, habilidades y mejoras en inglés, salvo los datos extraídos del juego (materiales y habilidades de armaduras), que están en español.
 - Los tipos de las armas legendarias (p. ej. *Forgefall* = Sharpshot Bow) se contrastaron con PowerPyx, porque en la página de legendarios de Game8 no aparecían sus stats.
 
@@ -90,7 +89,7 @@ Las ilustraciones pertenecen a Guerrilla y Sony Interactive Entertainment y se u
 
 ## Datos extraídos del juego
 
-Los stats de las armas a distancia (112 armas) salen de los archivos del juego, leídos con Odradek (`odradek export`):
+Los stats de las armas a distancia (96 armas) salen de los archivos del juego, leídos con Odradek (`odradek export`), no de wikis:
 
 - `stats`: perks del arma al nivel 5; `baseStats`: perks al comprarla (nivel 0).
 - `upgrades`: por cada nivel de mejora, los perks nuevos, si desbloquea el disparo potenciado y la lista de materiales (`cost`).
@@ -98,6 +97,9 @@ Los stats de las armas a distancia (112 armas) salen de los archivos del juego, 
 - `sellValue`: valor de venta en fragmentos de metal.
 
 Se comprobó contra capturas del juego (La Forja Explosiva e Ira de Iriv al nivel 5): los porcentajes coinciden.
+No hay datos del juego para 16 armas de la lista de Game8 cuyo nombre no aparece en los archivos exportados
+(`Wings of the Ten`, `Regalla's Wrath`, `Cleaving Sharpshot Bow`…); conservan lo que ya tenían.
+Las armas cuerpo a cuerpo (lanzas) se ignoran a propósito.
 
 ## Lista de equipo y ficha del objeto
 
@@ -118,8 +120,22 @@ Las armaduras mejorables (45) traen mejoras por nivel (habilidades y materiales)
 
 Version con todos los ojetos añadidos o almenos todos los exportables con Odradek.
 
+## Mi partida (lector de guardados)
+
+La página puede leer tu guardado de Horizon Forbidden West y marcar qué armas y armaduras tienes, qué build puedes montar ya y qué te falta.
+
+- **Cómo funciona:** el guardado (`.dat`) no está cifrado y guarda el UUID de cada objeto que la partida conoce. `static/hfw-uuids.json` enlaza cada objeto del catálogo con sus UUID y la página los busca dentro del archivo.
+- **Versión Java (en tu PC):** al abrir la web lee sola el guardado más reciente de `Documentos\Horizon Forbidden West Complete Edition\<id>\` (o `Horizon Forbidden West`). Otra carpeta: `HFW_SAVE_DIR=ruta`. Endpoint: `GET /api/save`.
+- **Versión estática (GitHub Pages):** botón «Subir mi guardado (.dat)». El archivo se lee en tu navegador y no se sube a ningún servidor.
+- Usa `quicksave`, `autosave`, `courtesysave` o `manualsave`, nunca `profile.dat`.
+- Límites: detecta qué objetos aparecen en el guardado, no su nivel de mejora. «Aparece» puede incluir objetos que tuviste. Quedan fuera las lanzas y los 20 objetos sin datos del juego.
+
+## Web estática (GitHub Pages)
+
+La carpeta `docs/` contiene la misma web sin servidor Java: `static-api.js` responde en el navegador a lo que antes respondía `/api/*`, a partir de `hfw-data.json`. Cada versión está en `docs/es/` y `docs/en/`.
+
 ## Créditos
 
-- Los datos del juego (stats, mejoras, costes e iconos) se extrajeron con [Odradek](https://github.com/ShadelessFox/odradek), de **[ShadelessFox](https://github.com/ShadelessFox)**.
+- Los datos del juego (stats, mejoras, costes e iconos) se extrajeron con [Odradek](https://github.com/ShadelessFox/odradek), de **ShadelessFox**.
 - Horizon Forbidden West, sus datos, nombres e ilustraciones pertenecen a Guerrilla y Sony Interactive Entertainment. Proyecto de aficionado sin relación con ellos.
 
