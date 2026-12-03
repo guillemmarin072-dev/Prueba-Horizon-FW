@@ -1,3 +1,5 @@
+🇪🇸 Español · [🇬🇧 English](hfw-builds-en/README.md)
+
 # Builds de Horizon Forbidden West (Java, sin base de datos)
 
 Web que recomienda **clase y build** de Horizon Forbidden West según la fase del juego que elijas.

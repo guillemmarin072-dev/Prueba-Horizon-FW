@@ -1,3 +1,5 @@
+[🇪🇸 Español](../README.md) · 🇬🇧 English
+
 # Horizon Forbidden West Builds (Java, no database) — English version
 
 A website that recommends a **class and build** for Horizon Forbidden West depending on the game phase you pick.
