@@ -5,7 +5,7 @@ Los datos salen de la guía *Best Builds Guide* de Game8 y viven en un archivo J
 **no hace falta base de datos, ni Maven, ni descargar librerías**. Solo el JDK.
 
 - 6 clases (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 fases (inicio, mitad, final, post-juego, NG+ y DLC) = **30 builds**
-- Catálogo de **163 objetos** (114 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
+- Catálogo de **167 objetos** (118 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
 - La fase «NG+ y DLC» son builds propias hechas con mis stats; las otras cuatro salen de Game8
 - Eliges fase y clase, y la página te lleva paso a paso a la build completa.
 
@@ -121,6 +121,8 @@ Las armaduras mejorables (45) traen mejoras por nivel (habilidades y materiales)
 Version con todos los ojetos añadidos o almenos todos los exportables con Odradek.
 
 ## Mi partida (lector de guardados)
+
+También puedes indicar tu **nivel** y la página te sugiere la fase que te toca: 1-10 Inicio, 11-20 Mitad, 21-30 Final, 31-40 Post-juego y 41 o más NG+ y DLC. Con el guardado cargado, el ranking prioriza las builds de esa fase según el equipo que tienes. El nivel se escribe a mano (el guardado no permite leerlo todavía) y se recuerda en tu navegador.
 
 La página puede leer tu guardado de Horizon Forbidden West y marcar qué armas y armaduras tienes, qué build puedes montar ya y qué te falta.
 

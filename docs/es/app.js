@@ -496,7 +496,7 @@
       if (!state.meta.phases.some((p) => p.code === state.phase)) state.phase = state.meta.phases[0].code;
       if (!state.meta.classes.some((c) => c.code === state.classCode)) state.classCode = null;
       $('data-source').textContent = ' Datos incluidos en la aplicación, sin base de datos.';
-      window.HFWApp = { phase: () => state.phase, meta: () => state.meta, items: () => gear.items, openBuild: async (c) => { state.classCode = c; renderClasses(); await loadBuild(); goTo($('build'), $('build-title')); } };
+      window.HFWApp = { phase: () => state.phase, meta: () => state.meta, items: () => gear.items, setPhase: (p) => { state.phase = p; renderPhases(); if (state.classCode) loadBuild(); else writeHash(); goTo($('class-step'), $('class-title')); }, openBuild: async (c, ph) => { state.classCode = c; if (ph) { state.phase = ph; renderPhases(); } renderClasses(); await loadBuild(); goTo($('build'), $('build-title')); } };
       window.addEventListener('hfwsave', () => { if (state.classCode) loadBuild(); renderGearList(); });
       loadCart(); mountCartButton();
       renderPhases(); renderClasses(); renderSurges(); renderGear();

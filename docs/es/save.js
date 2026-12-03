@@ -12,8 +12,9 @@
       owned: 'Lo tienes', loaded: (f, w, o, d) => `Partida leída: ${f}${d ? ' · ' + d : ''} · ${w} armas y ${o} armaduras encontradas`,
       badFile: 'Ese archivo no es un guardado de Horizon Forbidden West (.dat).', profile: 'Ese es el perfil (profile.dat), no una partida. Elige quicksave, autosave o manualsave.',
       none: 'No se ha encontrado ningún guardado en este equipo; sube el archivo a mano.', reading: 'Leyendo…',
-      rank: 'Qué build puedes montar con lo que tienes', rankPhase: (p) => `Fase: ${p}. Ordenado por objetos que ya tienes.`,
+      rank: 'Qué build puedes montar con lo que tienes', rankAll: 'Las mejores builds de todas las fases según el equipo que ya tienes (a igualdad, la fase más avanzada).', rankOne: 'Ordenado por objetos que ya tienes en la fase elegida.', phaseLabel: 'Fase:', allPhases: 'Todas las fases',
       have: (a, b) => `Tienes ${a} de ${b} objetos`, missing: 'Te falta: ', all: 'Tienes todo el equipo de esta build.',
+      levelLabel: 'Mi nivel:', levelHint: 'Del 1 al 10: Inicio · 11-20: Mitad · 21-30: Final · 31-40: Post-juego · 41 o más: NG+ y DLC.', levelPhase: (p) => `Con tu nivel te toca la fase: ${p}.`, levelGo: 'Ver las builds de esta fase', byLevel: (l, p) => `Según mi nivel (${l}: ${p})`,
       mine: 'Mi partida', haveIt: 'Lo tengo', dontHave: 'No lo tengo', note: 'Se ignoran las lanzas y los objetos sin datos del juego.',
     },
     en: {
@@ -22,13 +23,15 @@
       owned: 'You own it', loaded: (f, w, o, d) => `Save read: ${f}${d ? ' · ' + d : ''} · ${w} weapons and ${o} outfits found`,
       badFile: 'That file is not a Horizon Forbidden West save (.dat).', profile: 'That is the profile (profile.dat), not a game save. Pick quicksave, autosave or manualsave.',
       none: 'No save was found on this computer; upload the file by hand.', reading: 'Reading…',
-      rank: 'Which build you can assemble with what you own', rankPhase: (p) => `Phase: ${p}. Sorted by how many items you already own.`,
+      rank: 'Which build you can assemble with what you own', rankAll: 'The best builds across all phases for the gear you already own (ties go to the later phase).', rankOne: 'Sorted by how many items you own in the chosen phase.', phaseLabel: 'Phase:', allPhases: 'All phases',
       have: (a, b) => `You own ${a} of ${b} items`, missing: 'Missing: ', all: 'You own all the gear of this build.',
+      levelLabel: 'My level:', levelHint: 'Level 1-10: Early · 11-20: Mid · 21-30: Late · 31-40: Post-game · 41 or more: NG+ and DLC.', levelPhase: (p) => `At your level you are in phase: ${p}.`, levelGo: 'See the builds for this phase', byLevel: (l, p) => `By my level (${l}: ${p})`,
       mine: 'My save', haveIt: 'I own it', dontHave: 'I do not own it', note: 'Spears and items without game data are ignored.',
     },
   }[LANG];
   const KEY = 'hfw-save-v1';
-  const S = { owned: null, info: null, table: null, auto: false };
+  const S = { owned: null, info: null, table: null, auto: false, level: null };
+  const LKEY = 'hfw-level-v1';
 
   // ---------- Lectura del archivo ----------
   const uuidLE = (u) => {
@@ -70,7 +73,18 @@
 
   // ---------- Estado ----------
   function persist() { try { localStorage.setItem(KEY, JSON.stringify({ owned: [...(S.owned || [])], info: S.info })); } catch { /* sin almacenamiento */ } }
+  function restoreLevel() { try { const v = parseInt(localStorage.getItem(LKEY) || '', 10); if (v >= 1 && v <= 99) S.level = v; } catch { /* ignorar */ } }
+  function setLevel(v) {
+    const n = parseInt(v, 10); S.level = n >= 1 && n <= 99 ? n : null;
+    try { if (S.level) localStorage.setItem(LKEY, String(S.level)); else localStorage.removeItem(LKEY); } catch { /* ignorar */ }
+    rankPhase = S.level ? 'level' : 'all'; render();
+  }
+  function levelPhase() {
+    const meta = window.HFWApp && window.HFWApp.meta(); if (!meta || !S.level) return null;
+    return meta.phases[Math.min(Math.floor((S.level - 1) / 10), meta.phases.length - 1)];
+  }
   function restore() {
+    restoreLevel();
     try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && Array.isArray(v.owned)) { S.owned = new Set(v.owned); S.info = v.info; } } catch { /* ignorar */ }
   }
   function apply(owned, info) {
@@ -108,6 +122,15 @@
     for (const i of items) if (has(i.name)) (i.category === 'Outfit' ? o++ : w++);
     return [w, o];
   };
+  function levelBox() {
+    const ph = levelPhase();
+    const inp = el('input', { type: 'number', min: '1', max: '99', inputmode: 'numeric', id: 'my-level', class: 'level-input', value: S.level ? String(S.level) : '', 'aria-label': TXT.levelLabel, onchange: (e) => setLevel(e.target.value) });
+    return el('div', { class: 'level-box' },
+      el('label', { for: 'my-level', text: TXT.levelLabel + ' ' }), inp,
+      el('p', { class: 'hint', text: TXT.levelHint }),
+      ph ? el('p', { class: 'status', role: 'status' }, TXT.levelPhase(ph.name) + ' ',
+        el('button', { type: 'button', class: 'btn btn-quiet', text: TXT.levelGo, onclick: () => window.HFWApp.setPhase(ph.code) })) : null);
+  }
   function render() {
     const box = document.getElementById('mysave'); if (!box) return;
     const input = el('input', { type: 'file', accept: '.dat', class: 'sr-only', id: 'save-file', onchange: (e) => { if (e.target.files[0]) fromFile(e.target.files[0]); e.target.value = ''; } });
@@ -122,29 +145,46 @@
       el('p', { class: 'hint', text: TXT.where }),
       status ? el('p', { class: 'status', role: 'status', text: status }) : null,
       S.owned && S.info ? el('p', { class: 'note', text: TXT.loaded(S.info.file, w, o, S.info.date) }) : null,
+      levelBox(),
       el('div', { id: 'mysave-rank' })].filter(Boolean));
     refresh();
+  }
+  const CACHE = { builds: null };
+  let rankPhase = 'all';
+  rankPhase = (() => { try { return parseInt(localStorage.getItem('hfw-level-v1') || '', 10) >= 1 ? 'level' : 'all'; } catch { return 'all'; } })();
+  async function allBuilds(meta) {
+    if (CACHE.builds) return CACHE.builds;
+    const jobs = [];
+    meta.phases.forEach((p, pi) => meta.classes.forEach((c) => jobs.push(
+      fetch(`/api/builds/${encodeURIComponent(c.code)}/${encodeURIComponent(p.code)}`).then((r) => (r.ok ? r.json() : null)).then((b) => (b ? { c, p, pi, b } : null)).catch(() => null))));
+    CACHE.builds = (await Promise.all(jobs)).filter(Boolean);
+    return CACHE.builds;
   }
   async function refresh() {
     const host = document.getElementById('mysave-rank'); const app = window.HFWApp;
     if (!host || !app || !S.owned) return;
     const meta = app.meta(); if (!meta) return;
-    const phase = app.phase(); const pname = (meta.phases.find((p) => p.code === phase) || {}).name || phase;
-    const rows = [];
-    for (const c of meta.classes) {
-      try {
-        const b = await (await fetch(`/api/builds/${encodeURIComponent(c.code)}/${encodeURIComponent(phase)}`)).json();
-        const gearItems = b.items.filter((i) => !/Spear/.test(i.category));
-        const have = gearItems.filter((i) => has(i.name)); const miss = gearItems.filter((i) => !has(i.name));
-        rows.push({ c, b, have: have.length, total: gearItems.length, miss: miss.map((i) => i.name) });
-      } catch { /* clase sin build */ }
-    }
-    rows.sort((x, y) => (y.have / (y.total || 1)) - (x.have / (x.total || 1)) || y.have - x.have);
+    const all = await allBuilds(meta);
+    const lp = levelPhase(); const eff = rankPhase === 'level' && !lp ? 'all' : rankPhase;
+    const rows = all.filter((r) => eff === 'all' || r.p.code === (eff === 'level' ? lp.code : eff)).map((r) => {
+      const gear = r.b.items.filter((i) => !/Spear/.test(i.category));
+      const miss = gear.filter((i) => !has(i.name)).map((i) => i.name);
+      return { ...r, have: gear.length - miss.length, total: gear.length, miss };
+    });
+    // Mejor cobertura primero; a igualdad, la fase más avanzada y la que más objetos tenga.
+    rows.sort((x, y) => (y.have / (y.total || 1)) - (x.have / (x.total || 1)) || y.pi - x.pi || y.have - x.have);
     if (document.getElementById('mysave-rank') !== host) return;
-    host.replaceChildren(el('h3', { text: TXT.rank }), el('p', { class: 'hint', text: TXT.rankPhase(pname) }),
-      el('ul', { class: 'rank-list' }, rows.map((r) => el('li', { class: 'rank-row' + (r.miss.length === 0 ? ' full' : '') },
-        el('button', { type: 'button', class: 'class-row', onclick: () => window.HFWApp.openBuild(r.c.code) },
-          el('span', { class: 'class-name', text: `${r.c.name} · ${r.b.name}` }),
+    const shown = eff === 'all' ? rows.slice(0, 8) : rows;
+    const sel = el('select', { id: 'rank-phase', 'aria-label': TXT.phaseLabel, onchange: (e) => { rankPhase = e.target.value; refresh(); } },
+      lp ? el('option', { value: 'level', text: TXT.byLevel(S.level, lp.name) }) : null,
+      el('option', { value: 'all', text: TXT.allPhases }),
+      ...meta.phases.map((p) => el('option', { value: p.code, text: p.name })));
+    sel.value = eff;
+    host.replaceChildren(el('h3', { text: TXT.rank }), el('p', { class: 'hint', text: eff === 'all' ? TXT.rankAll : TXT.rankOne }),
+      el('label', { class: 'rank-filter' }, el('span', { text: TXT.phaseLabel + ' ' }), sel),
+      el('ul', { class: 'rank-list' }, shown.map((r) => el('li', { class: 'rank-row' + (r.miss.length === 0 ? ' full' : '') },
+        el('button', { type: 'button', class: 'class-row', onclick: () => window.HFWApp.openBuild(r.c.code, r.p.code) },
+          el('span', { class: 'class-name', text: `${r.c.name} · ${r.b.name} (${r.p.name})` }),
           el('span', { class: 'class-tag', text: `${TXT.have(r.have, r.total)}${r.miss.length ? ' · ' + TXT.missing + r.miss.join(', ') : ' · ' + TXT.all}` }))))),
       el('p', { class: 'hint', text: TXT.note }));
   }

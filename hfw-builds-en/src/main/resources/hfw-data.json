@@ -23722,20 +23722,6 @@
    "stats": [],
    "note": "No screenshot."
   },
-  "Hunter Training Bow": {
-   "category": "Hunter Bow",
-   "rarity": "Uncommon",
-   "howToGet": "Practice weapon from the game; origin unconfirmed",
-   "origin": "base",
-   "armorType": null,
-   "statsLevel": null,
-   "stats": [],
-   "note": "Data extracted from the game: this weapon cannot be upgraded and has no perks of its own. Detected in a real save.",
-   "baseStats": [],
-   "upgrades": [],
-   "buyCost": [],
-   "image": "img/items/icono-14386-0.webp"
-  },
   "Quen Marine": {
    "category": "Outfit",
    "rarity": "Legendary",
@@ -24738,6 +24724,606 @@
      }
     ]
    }
+  },
+  "Blacktide Sharpshot Bow": {
+   "category": "Sharpshot Bow",
+   "rarity": "Very Rare",
+   "howToGet": "Origin unconfirmed",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": "max",
+   "stats": [
+    "+10% reload speed",
+    "+20% damage in focus",
+    "+25% fully charged damage"
+   ],
+   "note": "Data extracted from the game files (level 5). The percentages are those on the weapon's sheet.",
+   "baseStats": [
+    "+10% damage in focus"
+   ],
+   "chart": {
+    "perks": [
+     {
+      "label": "damage in focus",
+      "values": [
+       10,
+       10,
+       10,
+       10,
+       10,
+       20
+      ]
+     },
+     {
+      "label": "reload speed",
+      "values": [
+       0,
+       0,
+       0,
+       0,
+       10,
+       10
+      ]
+     },
+     {
+      "label": "fully charged damage",
+      "values": [
+       0,
+       25,
+       25,
+       25,
+       25,
+       25
+      ]
+     }
+    ],
+    "damage": [
+     1.0,
+     1.12,
+     1.3,
+     1.5,
+     1.75,
+     2.1
+    ]
+   },
+   "image": "img/items/icono-37927-0.webp",
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [
+      "+25% fully charged damage"
+     ],
+     "poweredShot": true,
+     "cost": [
+      {
+       "n": 127,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 4,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 4,
+       "item": "Small Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Medium Machine Core"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 212,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 6,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 2,
+       "item": "Clamberjaw Tail Duster"
+      },
+      {
+       "n": 1,
+       "item": "Thunderjaw Tail"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 300,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 10,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 1,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Thunderjaw Circulator"
+      },
+      {
+       "n": 1,
+       "item": "Stormbird Storm Cannon"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [
+      "+10% reload speed"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 450,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Stormbird Circulator"
+      },
+      {
+       "n": 4,
+       "item": "Slitherfang Earthgrinder"
+      },
+      {
+       "n": 1,
+       "item": "Clamberjaw Primary Nerve"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "perks": [
+      "+20% damage in focus"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 600,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 1,
+       "item": "Slitherfang Primary Nerve"
+      },
+      {
+       "n": 2,
+       "item": "Apex Ravager Heart"
+      },
+      {
+       "n": 1,
+       "item": "Apex Tremortusk Heart"
+      }
+     ]
+    }
+   ],
+   "buyCost": [
+    {
+     "n": 1,
+     "item": "Metal Shards"
+    }
+   ]
+  },
+  "Heartshatter Spike Thrower": {
+   "category": "Spike Thrower",
+   "rarity": "Rare",
+   "howToGet": "Origin unconfirmed",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": "max",
+   "stats": [
+    "+15% fully charged damage",
+    "+25% critical damage",
+    "+8% critical chance"
+   ],
+   "note": "Data extracted from the game files (level 4). The percentages are those on the weapon's sheet.",
+   "baseStats": [
+    "+3% critical chance"
+   ],
+   "sellValue": 275,
+   "chart": {
+    "perks": [
+     {
+      "label": "critical damage",
+      "values": [
+       0,
+       15,
+       15,
+       15,
+       25
+      ]
+     },
+     {
+      "label": "critical chance",
+      "values": [
+       3,
+       3,
+       3,
+       3,
+       8
+      ]
+     },
+     {
+      "label": "fully charged damage",
+      "values": [
+       0,
+       0,
+       15,
+       15,
+       15
+      ]
+     }
+    ],
+    "damage": [
+     1.0,
+     1.19,
+     1.38,
+     1.59,
+     1.86
+    ]
+   },
+   "image": "img/items/icono-43234-0.webp",
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [
+      "+15% critical damage"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 75,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 2,
+       "item": "Small Machine Core"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "+15% fully charged damage"
+     ],
+     "poweredShot": true,
+     "cost": [
+      {
+       "n": 112,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 1,
+       "item": "Medium Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Spikesnout Sac Webbing"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 150,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 3,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 2,
+       "item": "Medium Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Clamberjaw Circulator"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [
+      "+25% critical damage",
+      "+8% critical chance"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 250,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 6,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 3,
+       "item": "Medium Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Ravager Primary Nerve"
+      },
+      {
+       "n": 1,
+       "item": "Clamberjaw Tail Duster"
+      }
+     ]
+    }
+   ],
+   "buyCost": [
+    {
+     "n": 632,
+     "item": "Metal Shards"
+    },
+    {
+     "n": 1,
+     "item": "Spikesnout Circulator"
+    }
+   ]
+  },
+  "Strongarm Hunter Bow": {
+   "category": "Hunter Bow",
+   "rarity": "Uncommon",
+   "howToGet": "Origin unconfirmed",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": "max",
+   "stats": [
+    "+30% fully charged damage",
+    "+5% critical chance"
+   ],
+   "note": "Data extracted from the game files (level 3). The percentages are those on the weapon's sheet.",
+   "baseStats": [
+    "+30% fully charged damage"
+   ],
+   "sellValue": 75,
+   "chart": {
+    "perks": [
+     {
+      "label": "fully charged damage",
+      "values": [
+       30,
+       30,
+       30,
+       30
+      ]
+     },
+     {
+      "label": "critical chance",
+      "values": [
+       0,
+       0,
+       5,
+       5
+      ]
+     }
+    ],
+    "damage": [
+     1.0,
+     1.3,
+     1.51,
+     2.0
+    ]
+   },
+   "image": "img/items/icono-46652-0.webp",
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 50,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Braided Wire"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "+5% critical chance"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 75,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 1,
+       "item": "Clawstrider Circulator"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 95,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 1,
+       "item": "Small Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Clawstrider Razor Tail"
+      }
+     ]
+    }
+   ],
+   "buyCost": []
+  },
+  "Whisper Hunter Bow": {
+   "category": "Hunter Bow",
+   "rarity": "Uncommon",
+   "howToGet": "Origin unconfirmed",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": "max",
+   "stats": [
+    "+65% damage to unaware enemies"
+   ],
+   "note": "Data extracted from the game files (level 3). The percentages are those on the weapon's sheet.",
+   "baseStats": [
+    "+25% damage to unaware enemies"
+   ],
+   "sellValue": 250,
+   "chart": {
+    "perks": [
+     {
+      "label": "damage to unaware enemies",
+      "values": [
+       25,
+       25,
+       65,
+       65
+      ]
+     }
+    ],
+    "damage": [
+     1.0,
+     1.27,
+     1.48,
+     1.96
+    ]
+   },
+   "image": "img/items/icono-46699-0.webp",
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 50,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Braided Wire"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "+65% damage to unaware enemies"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 75,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 2,
+       "item": "Greenshine Sliver"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 95,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Braided Wire"
+      },
+      {
+       "n": 2,
+       "item": "Greenshine Sliver"
+      },
+      {
+       "n": 1,
+       "item": "Greenshine Fragment"
+      }
+     ]
+    }
+   ],
+   "buyCost": [
+    {
+     "n": 149,
+     "item": "Metal Shards"
+    }
+   ]
+  },
+  "Toy Bow": {
+   "category": "Hunter Bow",
+   "rarity": "Uncommon",
+   "howToGet": "Chest in a tower east of the Thunderjaw site, in the middle of the map (joke weapon)",
+   "origin": "base",
+   "armorType": null,
+   "statsLevel": null,
+   "stats": [],
+   "note": "Data extracted from the game: a joke weapon that fires toy arrows; it cannot be upgraded and has no perks of its own.",
+   "baseStats": [],
+   "image": "img/items/icono-46278-0.webp",
+   "upgrades": [],
+   "buyCost": []
   }
  },
  "builds": [

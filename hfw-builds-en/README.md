@@ -5,7 +5,7 @@ The data comes from Game8's *Best Builds Guide* and lives in a JSON file inside 
 **no database, no Maven, no libraries to download.** Just the JDK.
 
 - 6 classes (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 phases (early, mid, late, post-game, NG+ & DLC) = **30 builds**
-- Catalog of **163 items** (114 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
+- Catalog of **167 items** (118 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
 - The "NG+ & DLC" phase contains custom builds made from my own stats; the other four come from Game8
 - You pick a phase and a class, and the page walks you step by step to the full build.
 
@@ -74,6 +74,8 @@ The file is validated on startup; if an item or a skill is missing, the error sa
 If you add an item that exists in the game, also add its UUIDs to `static/hfw-uuids.json` so the save reader can find it.
 
 ## My save (save-file reader)
+
+You can also enter your **level** and the page suggests the phase you are in: 1-10 Early, 11-20 Mid, 21-30 Late, 31-40 Post-game and 41 or more NG+ and DLC. With a save loaded, the ranking puts the builds of that phase first according to the gear you own. The level is typed in by hand (it cannot be read from the save yet) and is remembered in your browser.
 
 The page can read your Horizon Forbidden West save and mark which weapons and outfits you own, which build you can assemble now and what is missing.
 
