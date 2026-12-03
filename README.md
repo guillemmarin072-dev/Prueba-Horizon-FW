@@ -1,5 +1,7 @@
 # Builds de Horizon Forbidden West (Java, sin base de datos)
 
+🌐 **Web:** [Abrir la web](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/)
+
 Web que recomienda **clase y build** de Horizon Forbidden West según la fase del juego que elijas.
 Los datos salen de la guía *Best Builds Guide* de Game8 y viven en un archivo JSON dentro de la aplicación:
 **no hace falta base de datos, ni Maven, ni descargar librerías**. Solo el JDK.
