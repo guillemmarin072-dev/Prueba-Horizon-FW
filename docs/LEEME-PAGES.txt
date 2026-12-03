@@ -1,0 +1,1 @@
+Static site for GitHub Pages. Spanish: docs/es/  English: docs/en/  (docs/index.html picks by browser language)
