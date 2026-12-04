@@ -1,11 +1,13 @@
 # Horizon Forbidden West Builds (Java, no database) — English version
 
+🌐 **Live site:** [Open the site](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/)
+
 A website that recommends a **class and build** for Horizon Forbidden West depending on the game phase you pick.
 The data comes from Game8's *Best Builds Guide* and lives in a JSON file inside the application:
 **no database, no Maven, no libraries to download.** Just the JDK.
 
 - 6 classes (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 phases (early, mid, late, post-game, NG+ & DLC) = **30 builds**
-- Catalog of **167 items** (118 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
+- Catalog of **164 items** (115 weapons and 49 outfits) with filters by type, rarity and origin (base game, Arena, New Game+, Burning Shores, pre-order)
 - The "NG+ & DLC" phase contains custom builds made from my own stats; the other four come from Game8
 - You pick a phase and a class, and the page walks you step by step to the full build.
 
@@ -83,7 +85,7 @@ The page can read your Horizon Forbidden West save and mark which weapons and ou
 - **Java version (on your PC):** when the web opens it reads the most recent save from `Documents\Horizon Forbidden West Complete Edition\<id>\` (or `Horizon Forbidden West`) by itself. Another folder: `HFW_SAVE_DIR=path`.
 - **Static version (GitHub Pages):** "Upload my save (.dat)" button. The file is read in your browser and is never uploaded to a server.
 - Use `quicksave`, `autosave`, `courtesysave` or `manualsave`, never `profile.dat`.
-- Limits: it detects which items appear in the save, not their upgrade level. Spears and the items without game data are left out.
+- Limits: it detects which items appear in the save, not their upgrade level. The 17 items without game data are left out.
 
 ## Notes
 - The Game8 guide dates from March 2022: it does not cover later changes or the Burning Shores DLC.
@@ -138,3 +140,7 @@ The `docs/` folder holds the same web without the Java server: `static-api.js` a
 
 - The game data (stats, upgrades, costs and icons) was extracted with [Odradek](https://github.com/ShadelessFox/odradek), by **ShadelessFox**.
 - Horizon Forbidden West, its data, names and artwork belong to Guerrilla and Sony Interactive Entertainment. Fan project, not affiliated with them.
+
+## Images
+
+13 weapons that have no icon of their own in the game data use the icon of another weapon of the same type and rarity (for example, Perimeter Tripcaster uses the Delver Tripcaster icon). The Oseram Artificer and Tenakth Reaver, Vindicator and High Marshal outfits were located in the game data (objects `[1:4322]`, `[1:2273]`, `[1:2274]` and `[1:1585]`) and now have icons and upgrades.

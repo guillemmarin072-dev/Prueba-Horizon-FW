@@ -1,13 +1,13 @@
 # Builds de Horizon Forbidden West (Java, sin base de datos)
 
-🌐 **Web:** [Abrir la web](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/)
+🌐 **Web online:** [Abrir la web](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/)
 
 Web que recomienda **clase y build** de Horizon Forbidden West según la fase del juego que elijas.
 Los datos salen de la guía *Best Builds Guide* de Game8 y viven en un archivo JSON dentro de la aplicación:
 **no hace falta base de datos, ni Maven, ni descargar librerías**. Solo el JDK.
 
 - 6 clases (Hunter, Warrior, Survivor, Machine Master, Infiltrator, Trapper) × 5 fases (inicio, mitad, final, post-juego, NG+ y DLC) = **30 builds**
-- Catálogo de **167 objetos** (118 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
+- Catálogo de **164 objetos** (115 armas y 49 armaduras) con filtros por tipo, rareza y origen (juego base, Arena, New Game+, Burning Shores, reserva)
 - La fase «NG+ y DLC» son builds propias hechas con mis stats; las otras cuatro salen de Game8
 - Eliges fase y clase, y la página te lleva paso a paso a la build completa.
 
@@ -132,7 +132,7 @@ La página puede leer tu guardado de Horizon Forbidden West y marcar qué armas 
 - **Versión Java (en tu PC):** al abrir la web lee sola el guardado más reciente de `Documentos\Horizon Forbidden West Complete Edition\<id>\` (o `Horizon Forbidden West`). Otra carpeta: `HFW_SAVE_DIR=ruta`. Endpoint: `GET /api/save`.
 - **Versión estática (GitHub Pages):** botón «Subir mi guardado (.dat)». El archivo se lee en tu navegador y no se sube a ningún servidor.
 - Usa `quicksave`, `autosave`, `courtesysave` o `manualsave`, nunca `profile.dat`.
-- Límites: detecta qué objetos aparecen en el guardado, no su nivel de mejora. «Aparece» puede incluir objetos que tuviste. Quedan fuera las lanzas y los 20 objetos sin datos del juego.
+- Límites: detecta qué objetos aparecen en el guardado, no su nivel de mejora. «Aparece» puede incluir objetos que tuviste. Quedan fuera los 17 objetos sin datos del juego.
 
 ## Web estática (GitHub Pages)
 
@@ -143,3 +143,7 @@ La carpeta `docs/` contiene la misma web sin servidor Java: `static-api.js` resp
 - Los datos del juego (stats, mejoras, costes e iconos) se extrajeron con [Odradek](https://github.com/ShadelessFox/odradek), de **ShadelessFox**.
 - Horizon Forbidden West, sus datos, nombres e ilustraciones pertenecen a Guerrilla y Sony Interactive Entertainment. Proyecto de aficionado sin relación con ellos.
 
+
+## Imágenes
+
+13 armas que no tienen icono propio en los datos del juego usan el icono de otra arma de su mismo tipo y calidad (por ejemplo, Perimeter Tripcaster usa el de Delver Tripcaster). Las armaduras Oseram Artificer y Tenakth Reaver, Vindicator y High Marshal se localizaron en los datos del juego (objetos `[1:4322]`, `[1:2273]`, `[1:2274]` y `[1:1585]`) y ya tienen icono y mejoras.

@@ -15,7 +15,7 @@
       rank: 'Qué build puedes montar con lo que tienes', rankAll: 'Las mejores builds de todas las fases según el equipo que ya tienes (a igualdad, la fase más avanzada).', rankOne: 'Ordenado por objetos que ya tienes en la fase elegida.', phaseLabel: 'Fase:', allPhases: 'Todas las fases',
       have: (a, b) => `Tienes ${a} de ${b} objetos`, missing: 'Te falta: ', all: 'Tienes todo el equipo de esta build.',
       levelLabel: 'Mi nivel:', levelHint: 'Del 1 al 10: Inicio · 11-20: Mitad · 21-30: Final · 31-40: Post-juego · 41 o más: NG+ y DLC.', levelPhase: (p) => `Con tu nivel te toca la fase: ${p}.`, levelGo: 'Ver las builds de esta fase', byLevel: (l, p) => `Según mi nivel (${l}: ${p})`,
-      mine: 'Mi partida', haveIt: 'Lo tengo', dontHave: 'No lo tengo', note: 'Se ignoran las lanzas y los objetos sin datos del juego.',
+      mine: 'Mi partida', haveIt: 'Lo tengo', dontHave: 'No lo tengo', note: 'Se ignoran los objetos sin datos del juego.',
     },
     en: {
       title: 'My save', lead: 'Read your Horizon Forbidden West save and the page will mark which weapons and outfits you own and which build you can assemble now. The file is read in your browser and is never uploaded anywhere.',
@@ -26,7 +26,7 @@
       rank: 'Which build you can assemble with what you own', rankAll: 'The best builds across all phases for the gear you already own (ties go to the later phase).', rankOne: 'Sorted by how many items you own in the chosen phase.', phaseLabel: 'Phase:', allPhases: 'All phases',
       have: (a, b) => `You own ${a} of ${b} items`, missing: 'Missing: ', all: 'You own all the gear of this build.',
       levelLabel: 'My level:', levelHint: 'Level 1-10: Early · 11-20: Mid · 21-30: Late · 31-40: Post-game · 41 or more: NG+ and DLC.', levelPhase: (p) => `At your level you are in phase: ${p}.`, levelGo: 'See the builds for this phase', byLevel: (l, p) => `By my level (${l}: ${p})`,
-      mine: 'My save', haveIt: 'I own it', dontHave: 'I do not own it', note: 'Spears and items without game data are ignored.',
+      mine: 'My save', haveIt: 'I own it', dontHave: 'I do not own it', note: 'Items without game data are ignored.',
     },
   }[LANG];
   const KEY = 'hfw-save-v1';

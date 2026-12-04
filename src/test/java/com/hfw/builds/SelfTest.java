@@ -135,7 +135,7 @@ public final class SelfTest {
                 check(!b.skills().isEmpty() || b.skillNote() != null, k + ": habilidades o nota");
                 b.items().forEach(i -> used.add(i.name()));
             }
-        eq(c.itemCount(), 167, "objetos en el catálogo");
+        eq(c.itemCount(), 164, "objetos en el catálogo");
         check(used.size() >= 70, "objetos usados por alguna build: " + used.size());
 
         // Catálogo de equipo: orígenes, tipos y stats de las capturas
@@ -143,10 +143,10 @@ public final class SelfTest {
         eq(c.listItems(null, null, "dlc", null).size(), 15, "15 objetos de Burning Shores");
         eq(c.listItems("Outfit", null, null, null).size(), 49, "49 armaduras");
         eq(c.listItems(null, null, null, "BLAST forge").stream().map(Model.Item::name).toList(), List.of("The Blast Forge"), "búsqueda por nombre sin distinguir mayúsculas");
-        eq(c.listItems("Spear", null, null, null).size(), 3, "3 lanzas");
+        eq(c.listItems("Spear", null, null, null).size(), 0, "sin lanzas en el cat\u00e1logo");
         eq(c.listItems(null, null, null, null).stream().filter(i -> !i.stats().isEmpty()).count(), 91L, "91 objetos con stats (armaduras de capturas + armas del juego)");
         eq(c.listItems(null, null, null, null).stream().filter(i -> i.statsLevel() != null).count(), 90L, "90 con nivel de stats");
-        eq(c.listItems(null, null, null, null).stream().filter(i -> !i.upgrades().isEmpty()).count(), 145L, "145 objetos (100 armas + 45 armaduras) con mejoras por nivel extraídas del juego");
+        eq(c.listItems(null, null, null, null).stream().filter(i -> !i.upgrades().isEmpty()).count(), 149L, "149 objetos (100 armas + 49 armaduras) con mejoras por nivel extraídas del juego");
         eq(c.listItems(null, null, null, null).stream().filter(i -> !i.baseStats().isEmpty()).count(), 64L, "64 objetos con stats de nivel 0 y nivel 5");
         check(c.listItems(null, null, null, "gravesinger's").get(0).howToGet().contains("3000 Metal Shards"), "coste de Gravesinger's Lament");
         check(c.listItems(null, null, null, "quen marine").get(0).baseStats().get(0).contains("cuerpo a cuerpo 34"), "Quen Marine nivel 0");
@@ -161,7 +161,7 @@ public final class SelfTest {
         check(c.listItems(null, null, null, "Hammerburst").stream().anyMatch(i -> !i.buyCost().isEmpty()), "coste de compra de Hammerburst");
         eq(blast.sellValue(), 1000, "valor de venta de The Blast Forge");
         check(blast.image() != null && java.nio.file.Files.exists(java.nio.file.Path.of("src/main/resources/static", blast.image())), "la imagen de The Blast Forge existe");
-        eq(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null).count(), 147L, "147 objetos con imagen (102 armas + 45 armaduras)");
+        eq(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null).count(), 164L, "164 objetos con imagen (115 armas + 49 armaduras)");
         check(c.listItems(null, null, null, null).stream().filter(i -> i.image() != null)
             .allMatch(i -> java.nio.file.Files.exists(java.nio.file.Path.of("src/main/resources/static", i.image()))), "todas las imágenes existen en disco");
         Model.Item iriv = c.listItems(null, null, null, "iriv").get(0);
@@ -257,7 +257,7 @@ public final class SelfTest {
                 }
             eq(n, 30, "30 builds servidas");
             var items = obj(Json.parse(get("/api/items").body()));
-            eq(arr(items.get("items")).size(), 167, "/api/items: 167 objetos");
+            eq(arr(items.get("items")).size(), 164, "/api/items: 164 objetos");
             eq(arr(obj(Json.parse(get("/api/items?origin=ngplus").body())).get("items")).size(), 8, "/api/items?origin=ngplus: 8");
             eq(arr(obj(Json.parse(get("/api/items?category=Boltblaster&rarity=Legendary").body())).get("items")).size(), 3, "/api/items: boltblasters legendarios");
             eq(arr(obj(Json.parse(get("/api/items?q=zzzz").body())).get("items")).size(), 0, "/api/items: sin resultados");

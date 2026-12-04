@@ -3889,7 +3889,224 @@
    "armorType": "Warrior",
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 600,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 2,
+       "item": "Dreadwing Primary Nerve"
+      },
+      {
+       "n": 5,
+       "item": "Dreadwing Metal Fang"
+      },
+      {
+       "n": 2,
+       "item": "Frostclaw Circulator"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "Resonator Blast+: level 1"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 800,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 2,
+       "item": "Frostclaw Primary Nerve"
+      },
+      {
+       "n": 3,
+       "item": "Frostclaw Sac Webbing"
+      },
+      {
+       "n": 2,
+       "item": "Thunderjaw Primary Nerve"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 1000,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 3,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 1,
+       "item": "Apex Thunderjaw Heart"
+      },
+      {
+       "n": 3,
+       "item": "Apex Ravager Heart"
+      },
+      {
+       "n": 3,
+       "item": "Stormbird Storm Cannon"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [
+      "Energized Duration: level 1"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 1200,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 4,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 2,
+       "item": "Stormbird Circulator"
+      },
+      {
+       "n": 1,
+       "item": "Apex Stormbird Heart"
+      },
+      {
+       "n": 2,
+       "item": "Fireclaw Sac Webbing"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "perks": [
+      "Resonator Blast+: level 2",
+      "Energized Duration: level 2"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 1500,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 5,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 2,
+       "item": "Slaughterspine Circulator"
+      },
+      {
+       "n": 2,
+       "item": "Apex Frostclaw Heart"
+      },
+      {
+       "n": 1,
+       "item": "Apex Slaughterspine Heart"
+      }
+     ]
+    }
+   ],
+   "baseStats": [],
+   "chart": {
+    "unit": "level",
+    "perks": [
+     {
+      "label": "Power Attack+",
+      "values": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "label": "Energized Duration",
+      "values": [
+       0,
+       0,
+       0,
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "label": "Resonator Blast+",
+      "values": [
+       0,
+       0,
+       1,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "label": "Resonator Buildup",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Resonator Damage",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Valor Surge Master",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "image": "img/items/armadura-1-10541.webp"
   },
   "Fire Hunter Bow": {
    "category": "Hunter Bow",
@@ -5765,7 +5982,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-2111.webp"
   },
   "Carja's Bane": {
    "category": "Warrior Bow",
@@ -6104,7 +6322,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-55751-0.webp"
   },
   "Exacting Sharpshot Bow": {
    "category": "Sharpshot Bow",
@@ -7494,7 +7713,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-2547.webp"
   },
   "Wings of the Ten": {
    "category": "Blastsling",
@@ -7504,7 +7724,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-4340.webp"
   },
   "Explosive Tripcaster": {
    "category": "Tripcaster",
@@ -7883,7 +8104,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-1665.webp"
   },
   "Delver Tripcaster": {
    "category": "Tripcaster",
@@ -10432,7 +10654,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-43234-0.webp"
   },
   "Bellowblast Spike Thrower": {
    "category": "Spike Thrower",
@@ -10800,7 +11023,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-56975-0.webp"
   },
   "The Skykiller": {
    "category": "Spike Thrower",
@@ -11437,7 +11661,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-2535.webp"
   },
   "Sunshot Hunter Bow": {
    "category": "Hunter Bow",
@@ -11447,7 +11672,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-2535.webp"
   },
   "Berserker Hunter Bow": {
    "category": "Hunter Bow",
@@ -13706,7 +13932,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-42417-0.webp"
   },
   "Hardweave Sharpshot Bow": {
    "category": "Sharpshot Bow",
@@ -14224,7 +14451,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-4182.webp"
   },
   "Warden Sharpshot Bow": {
    "category": "Sharpshot Bow",
@@ -14670,36 +14898,6 @@
      ]
     }
    ]
-  },
-  "Aloy's Spear": {
-   "category": "Spear",
-   "rarity": "Uncommon",
-   "howToGet": "From the start",
-   "origin": "base",
-   "armorType": null,
-   "statsLevel": null,
-   "stats": [],
-   "note": null
-  },
-  "Champion's Spear": {
-   "category": "Spear",
-   "rarity": "Rare",
-   "howToGet": "Modify Aloy's spear in Main Quest 2: The Point of the Lance",
-   "origin": "base",
-   "armorType": null,
-   "statsLevel": null,
-   "stats": [],
-   "note": null
-  },
-  "Nora Legacy Spear": {
-   "category": "Spear",
-   "rarity": "Rare",
-   "howToGet": "Pre-order bonus",
-   "origin": "preorder",
-   "armorType": null,
-   "statsLevel": null,
-   "stats": [],
-   "note": null
   },
   "Frost Blastsling": {
    "category": "Blastsling",
@@ -17182,7 +17380,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "image": "img/items/icono-1-1533.webp"
   },
   "Plasma Boltblaster": {
    "category": "Boltblaster",
@@ -19237,7 +19436,191 @@
    "armorType": "Hunter",
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 127,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 4,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 4,
+       "item": "Small Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Medium Machine Core"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "Weapon Stamina+: level 1"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 212,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 6,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 3,
+       "item": "Stalker Stealth Generator"
+      },
+      {
+       "n": 2,
+       "item": "Clamberjaw Tail Duster"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 300,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 10,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 1,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Clamberjaw Circulator"
+      },
+      {
+       "n": 1,
+       "item": "Tideripper Tail Fin"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 450,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Tideripper Circulator"
+      },
+      {
+       "n": 2,
+       "item": "Apex Stalker Heart"
+      },
+      {
+       "n": 1,
+       "item": "Stalker Primary Nerve"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "perks": [
+      "Weapon Stamina+: level 2"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 600,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 1,
+       "item": "Frostclaw Primary Nerve"
+      },
+      {
+       "n": 8,
+       "item": "Tremortusk Tusk"
+      },
+      {
+       "n": 1,
+       "item": "Apex Dreadwing Heart"
+      }
+     ]
+    }
+   ],
+   "baseStats": [],
+   "chart": {
+    "unit": "level",
+    "perks": [
+     {
+      "label": "Weapon Stamina+",
+      "values": [
+       0,
+       0,
+       1,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "label": "Valor On Impact",
+      "values": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "label": "Stamina Regen",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Low Health Valor",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "image": "img/items/armadura-1-4129.webp"
   },
   "Sobeck's Raiment": {
    "category": "Outfit",
@@ -22020,7 +22403,202 @@
    "armorType": "Mixed Gear",
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 127,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 4,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 1,
+       "item": "Medium Machine Core"
+      },
+      {
+       "n": 4,
+       "item": "Small Machine Core"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "Silent Strike Gain: level 1"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 212,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 6,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 3,
+       "item": "Sunwing Shield Caster"
+      },
+      {
+       "n": 2,
+       "item": "Elemental Clawstrider Sac Webbing"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 300,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 10,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 1,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Elemental Clawstrider Circulator"
+      },
+      {
+       "n": 3,
+       "item": "Behemoth Force Loader"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 450,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Behemoth Circulator"
+      },
+      {
+       "n": 2,
+       "item": "Stormbird Storm Cannon"
+      },
+      {
+       "n": 1,
+       "item": "Sunwing Primary Nerve"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "perks": [
+      "Silent Strike Gain: level 2"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 600,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 1,
+       "item": "Stormbird Primary Nerve"
+      },
+      {
+       "n": 6,
+       "item": "Slitherfang Earthgrinder"
+      },
+      {
+       "n": 1,
+       "item": "Apex Frostclaw Heart"
+      }
+     ]
+    }
+   ],
+   "baseStats": [],
+   "chart": {
+    "unit": "level",
+    "perks": [
+     {
+      "label": "Silent Strike Gain",
+      "values": [
+       0,
+       0,
+       1,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "label": "Weapon Stamina+",
+      "values": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "label": "Critical Strike+",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Valor Surge Master",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Resilient Trapper",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "image": "img/items/armadura-1-10281.webp"
   },
   "Tenakth High Marshal": {
    "category": "Outfit",
@@ -22030,7 +22608,191 @@
    "armorType": "Mixed Gear",
    "statsLevel": null,
    "stats": [],
-   "note": null
+   "note": null,
+   "upgrades": [
+    {
+     "level": 1,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 127,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 4,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 4,
+       "item": "Small Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Medium Machine Core"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "perks": [
+      "Mounted Archer: level 1"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 212,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 6,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 2,
+       "item": "Rockbreaker Mining Claw"
+      },
+      {
+       "n": 1,
+       "item": "Stormbird Storm Cannon"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 300,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 10,
+       "item": "Sturdy Plate"
+      },
+      {
+       "n": 1,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Stormbird Circulator"
+      },
+      {
+       "n": 1,
+       "item": "Thunderjaw Tail"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "perks": [],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 450,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 2,
+       "item": "Large Machine Core"
+      },
+      {
+       "n": 1,
+       "item": "Thunderjaw Circulator"
+      },
+      {
+       "n": 2,
+       "item": "Frostclaw Sac Webbing"
+      },
+      {
+       "n": 1,
+       "item": "Rockbreaker Primary Nerve"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "perks": [
+      "Mounted Archer: level 2"
+     ],
+     "poweredShot": false,
+     "cost": [
+      {
+       "n": 600,
+       "item": "Metal Shards"
+      },
+      {
+       "n": 1,
+       "item": "Luminous Brainstem"
+      },
+      {
+       "n": 1,
+       "item": "Frostclaw Primary Nerve"
+      },
+      {
+       "n": 2,
+       "item": "Apex Clamberjaw Heart"
+      },
+      {
+       "n": 1,
+       "item": "Apex Slitherfang Heart"
+      }
+     ]
+    }
+   ],
+   "baseStats": [],
+   "chart": {
+    "unit": "level",
+    "perks": [
+     {
+      "label": "Mounted Archer",
+      "values": [
+       0,
+       0,
+       1,
+       1,
+       1,
+       2
+      ]
+     },
+     {
+      "label": "Resonator Blast+",
+      "values": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "label": "Low Health Melee",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "label": "Melee Damage",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "image": "img/items/armadura-1-3161.webp"
   },
   "The Emperor's Reign": {
    "category": "Hunter Bow",
@@ -23720,7 +24482,8 @@
    "armorType": null,
    "statsLevel": null,
    "stats": [],
-   "note": "No screenshot."
+   "note": "No screenshot.",
+   "image": "img/items/icono-46652-0.webp"
   },
   "Quen Marine": {
    "category": "Outfit",
