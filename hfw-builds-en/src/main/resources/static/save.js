@@ -4,7 +4,7 @@
  * Con el servidor Java (/api/save) puede leerse solo desde la carpeta de guardados del PC. */
 (function () {
   'use strict';
-  const LANG = (document.documentElement.lang || 'es').slice(0, 2) === 'en' ? 'en' : 'es';
+  const LANG = ['en', 'ja'].includes((document.documentElement.lang || 'es').slice(0, 2)) ? (document.documentElement.lang || 'es').slice(0, 2) : 'es';
   const TXT = {
     es: {
       title: 'Mi partida', lead: 'Lee tu guardado de Horizon Forbidden West y la página marcará qué armas y armaduras tienes y qué build puedes montar ya. El archivo se lee en tu navegador y no se sube a ningún sitio.',
@@ -27,6 +27,17 @@
       have: (a, b) => `You own ${a} of ${b} items`, missing: 'Missing: ', all: 'You own all the gear of this build.',
       levelLabel: 'My level:', levelHint: 'Level 1-10: Early · 11-20: Mid · 21-30: Late · 31-40: Post-game · 41 or more: NG+ and DLC.', levelPhase: (p) => `At your level you are in phase: ${p}.`, levelGo: 'See the builds for this phase', byLevel: (l, p) => `By my level (${l}: ${p})`,
       mine: 'My save', haveIt: 'I own it', dontHave: 'I do not own it', note: 'Items without game data are ignored.',
+    },
+    ja: {
+      title: 'セーブデータ', lead: 'Horizon Forbidden Westのセーブデータを読み込むと、持っている武器と防具に印が付き、今すぐ組めるビルドがわかります。ファイルはブラウザ内で読み取られ、どこにもアップロードされません。',
+      upload: 'セーブデータ（.dat）をアップロード', auto: 'このPCから読み込む', clear: '解除', where: '通常の場所: ドキュメント\\Horizon Forbidden West Complete Edition\\<あなたのID>\\（quicksave、autosave、manualsave…）。profile.datは使わないでください。',
+      owned: '所持', loaded: (f, w, o, d) => `セーブデータを読み込みました: ${f}${d ? ' · ' + d : ''} · 武器${w}個、防具${o}個を検出`,
+      badFile: 'このファイルはHorizon Forbidden Westのセーブデータ（.dat）ではありません。', profile: 'これはプロフィール（profile.dat）で、セーブデータではありません。quicksave、autosave、manualsaveのいずれかを選んでください。',
+      none: 'このPCでセーブデータが見つかりませんでした。ファイルを手動でアップロードしてください。', reading: '読み込み中…',
+      rank: '持っている装備で組めるビルド', rankAll: 'すべての進行度のうち、今の装備で最も組みやすいビルド（同点なら後の進行度を優先）。', rankOne: '選択した進行度で、持っているアイテムの多い順。', phaseLabel: '進行度:', allPhases: 'すべての進行度',
+      have: (a, b) => `${b}個中${a}個を所持`, missing: '不足: ', all: 'このビルドの装備はすべてそろっています。',
+      levelLabel: 'マイレベル:', levelHint: 'レベル1〜10: 序盤 · 11〜20: 中盤 · 21〜30: 終盤 · 31〜40: クリア後 · 41以上: NG+・DLC。', levelPhase: (p) => `あなたのレベルでの進行度: ${p}。`, levelGo: 'この進行度のビルドを見る', byLevel: (l, p) => `レベル別（${l}: ${p}）`,
+      mine: 'セーブデータ', haveIt: '所持している', dontHave: '所持していない', note: 'ゲームデータのないアイテムは無視されます。',
     },
   }[LANG];
   const KEY = 'hfw-save-v1';

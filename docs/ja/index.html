@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horizon Forbidden West ビルド (HFW)</title>
+  <meta name="description" content="進行度とクラスを選ぶだけで、Horizon Forbidden Westのビルドがわかります。武器、防具、レベルごとの強化、スキル、勇技、必要素材リスト付き。">
+  <meta name="keywords" content="ホライゾン フォビドゥンウエスト ビルド, HFW ビルド, おすすめビルド, 武器, 防具, 勇技, Burning Shores, Horizon Forbidden West builds">
+  <link rel="canonical" href="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/ja/">
+  <link rel="alternate" hreflang="ja" href="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/ja/">
+  <link rel="alternate" hreflang="es" href="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/">
+  <link rel="alternate" hreflang="en" href="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/">
+  <link rel="alternate" hreflang="x-default" href="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/">
+  <meta property="og:type" content="website"><meta property="og:title" content="Horizon Forbidden West ビルド (HFW)"><meta property="og:description" content="進行度とクラスを選ぶだけで、Horizon Forbidden Westのビルドがわかります。武器、防具、レベルごとの強化、スキル、勇技、必要素材リスト付き。"><meta property="og:url" content="https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/ja/"><meta property="og:locale" content="ja_JP">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Horizon Forbidden West ビルド (HFW)", "url": "https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/ja/", "inLanguage": "ja", "description": "Horizon Forbidden Westのビルド攻略と装備データベース"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"><div class="backdrop-layer"></div><div class="backdrop-layer"></div></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Horizon Forbidden West ビルド、ホーム">Horizon Forbidden West ビルド</a>
+    <a class="source" style="margin-left:auto;margin-right:16px" href="../es/" hreflang="es" lang="es">Español</a>
+    <a class="source" style="margin-right:16px" href="../en/" hreflang="en" lang="en">English</a>
+    <a class="source" href="https://game8.co/games/Horizon-Forbidden-West/archives/368745" target="_blank" rel="noopener">データ提供: Game8の攻略ガイド</a>
+  </header>
+
+  <main>
+    <section class="picker" aria-labelledby="picker-title">
+      <div class="picker-intro">
+        <h1 id="picker-title">進行度とクラスを選ぶと、ビルドを表示します</h1>
+        <p>ストーリーの進行度と遊びたいクラスを選んでください。装備・スキル・勇技を含む完全なビルドが表示されます。</p>
+      </div>
+
+      <fieldset class="field">
+        <legend>ゲームのどこまで進めましたか？</legend>
+        <div class="segmented" id="phases" role="group" aria-label="ゲームの進行度"></div>
+        <p class="hint" id="phase-hint"></p>
+      </fieldset>
+
+      <div class="class-step" id="class-step">
+        <h2 class="step-title" id="class-title" tabindex="-1">どのクラスで遊びますか？</h2>
+        <ul class="class-list" id="classes"></ul>
+      </div>
+    </section>
+
+    <section class="mysave" id="mysave" aria-label="セーブデータ"></section>
+
+    <section class="build" id="build" aria-labelledby="build-title" hidden></section>
+
+    <section class="surges" aria-labelledby="surges-title">
+      <div class="band band-surges">
+        <h2 id="surges-title">ティア別の勇技</h2>
+        <p class="lead">Game8のランキング（上位から順）。各勇技は、そのクラスのスキルツリーで解放されます。</p>
+      </div>
+      <div class="surge-grid" id="surges"></div>
+    </section>
+
+    <section class="gear" aria-labelledby="gear-title">
+      <div class="band band-gear">
+        <h2 id="gear-title">すべての装備</h2>
+        <p class="lead">基本ゲーム、アリーナ、ニューゲーム＋、Burning Shoresの武器と防具。アイテムを開くとステータスが見られます。</p>
+      </div>
+      <div class="gear-filters" id="gear-filters"></div>
+      <p class="gear-count" id="gear-count" aria-live="polite"></p>
+      <div class="gear-list" id="gear-list"></div>
+      <p class="ranking-empty" id="gear-empty" hidden>条件に合うアイテムがありません。</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>ファンによるプロジェクトで、Guerrilla社およびソニーとは関係ありません。背景のイラストは公式アートブックのもので、Guerrilla社とSony Interactive Entertainmentに帰属します。<span id="data-source"></span></p>
+  </footer>
+
+  <script src="static-api.js"></script>
+  <script src="save.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

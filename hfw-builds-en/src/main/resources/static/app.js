@@ -124,7 +124,7 @@
       h('div', { class: 'surge-top' },
         h('span', { class: 'surge-name', text: v.name }),
         h('span', { class: 'tier t-' + v.tier, text: v.tier, title: 'Tier ' + v.tier }),
-        withBadge ? h('span', { class: 'tag' + (v.isPrimary ? '' : ' alt'), text: v.isPrimary ? 'Recomendado' : 'Alternativa' }) : null),
+        withBadge ? h('span', { class: 'tag' + (v.isPrimary ? '' : ' alt'), text: v.isPrimary ? 'Recommended' : 'Alternative' }) : null),
       h('p', { text: v.description }));
   }
 

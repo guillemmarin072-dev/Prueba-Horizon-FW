@@ -1,6 +1,6 @@
 # Horizon Forbidden West Builds (Java, no database) — English version
 
-🌐 **Live site:** [Open the site](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/)
+🌐 **Live site:** [Open the site](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/) · [Español](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/es/) · [English](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/en/) · [日本語](https://guillemmarin072-dev.github.io/Prueba-Horizon-FW/ja/)
 
 A website that recommends a **class and build** for Horizon Forbidden West depending on the game phase you pick.
 The data comes from Game8's *Best Builds Guide* and lives in a JSON file inside the application:
