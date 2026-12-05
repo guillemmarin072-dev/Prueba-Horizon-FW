@@ -2,7 +2,7 @@
   'use strict';
 
   const CATEGORY_ES = {'Outfit': '防具', 'Hunter Bow': '狩人の弓', 'Warrior Bow': '戦弓', 'Sharpshot Bow': '長弓', 'Blastsling': 'ブラストスリング', 'Tripcaster': 'トラップキャスター', 'Ropecaster': 'ロープキャスター', 'Shredder Gauntlet': 'シュレッダーガントレット', 'Boltblaster': 'ボルトブラスター', 'Spike Thrower': 'スパイクスローワー', 'Spear': '槍', 'Special': '特殊武器'};
-  const ORIGIN_ES = {'base': '基本ゲーム', 'arena': 'アリーナ', 'ngplus': 'ニューゲーム＋', 'dlc': 'Burning Shores', 'preorder': '予約特典・特別版'};
+  const ORIGIN_ES = {'base': '基本ゲーム', 'arena': 'アリーナ', 'ngplus': 'ニューゲーム＋', 'dlc': '焦熱の海辺', 'preorder': '予約特典・特別版'};
   const ARMOR_ES = {'Hunter': '狩人', 'Warrior': '戦士', 'Infiltrator': '隠密', 'Survivor': '生存', 'Trapper': '罠', 'Machine Master': '機械', 'Mixed Gear': '混合'};
   const LEVEL_ES = {'max': 'レベル5のステータス', 'base': '未強化のステータス'};
   const RARITY_ES = {'Uncommon': 'アンコモン', 'Rare': 'レア', 'Very Rare': 'ベリーレア', 'Legendary': 'レジェンダリー'};
@@ -203,7 +203,7 @@
     base: '基本ゲームで入手できます。',
     arena: 'アリーナでアリーナトークンと交換して入手します。',
     ngplus: 'ニューゲーム＋でのみ、チャンピオンのトークンと交換して入手します。',
-    dlc: '拡張コンテンツ「Burning Shores」が必要です。',
+    dlc: '拡張コンテンツ「焦熱の海辺」が必要です。',
     preorder: '予約特典、または特別版に付属します。',
   };
   const groupLabel = (i) => i.armorType ? `${ARMOR_ES[i.armorType] || i.armorType}の防具` : (CATEGORY_ES[i.category] || i.category);
@@ -222,7 +222,7 @@
   }
 
   // ----- Carrito: 個のアイテムを固定中, guardados en el navegador -----
-  const CART_KEY = 'hfw-cart-v1';
+  const CART_KEY = 'hfw-cart-ja-v1';
   const cart = new Map(); // nombre -> nivel objetivo
   function loadCart() {
     try {

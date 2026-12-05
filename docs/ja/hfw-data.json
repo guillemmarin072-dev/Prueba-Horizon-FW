@@ -27,9 +27,9 @@
   },
   {
    "code": "ngplus",
-   "name": "NG+・DLC",
+   "name": "ニューゲーム＋・DLC",
    "sortOrder": 5,
-   "hint": "ニューゲーム＋、Burning Shores、アリーナの武器"
+   "hint": "ニューゲーム＋、焦熱の海辺、アリーナの武器"
   }
  ],
  "classes": [
@@ -300,10 +300,10 @@
   ]
  },
  "items": {
-  "Nora Sentinel": {
+  "ノラの哨兵": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "Barren Light、拠点付近、LATOPOLIS付近のステッチャーまたはハンター",
+   "howToGet": "焦土の光、拠点付近、LATOPOLIS付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -442,10 +442,10 @@
     ]
    }
   },
-  "Oseram Explorer": {
+  "オセラムの冒険家": {
    "category": "Outfit",
    "rarity": "Uncommon",
-   "howToGet": "Chainscrapeのステッチャーまたはハンター",
+   "howToGet": "チェーンスクレイプの縫製師または狩人",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -535,10 +535,10 @@
     ]
    }
   },
-  "Carja Shadow": {
+  "カージャの影": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "Plainsong、The Maw of the Arena、Scalding Spearのステッチャーまたはハンター",
+   "howToGet": "歌の平原、闘技場の入り口、熱砂の槍の縫製師または狩人",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -677,10 +677,10 @@
     ]
    }
   },
-  "Nora Huntress": {
+  "ノラの狩人": {
    "category": "Outfit",
    "rarity": "Uncommon",
-   "howToGet": "Chainscrapeのステッチャーまたはハンター",
+   "howToGet": "チェーンスクレイプの縫製師または狩人",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -770,10 +770,10 @@
     ]
    }
   },
-  "Utaru Whisperer": {
+  "ウタルの静寂": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "クエスト報酬: The Dying Lands",
+   "howToGet": "クエスト報酬: 死にゆく大地",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -912,10 +912,10 @@
     ]
    }
   },
-  "Carja Wanderer": {
+  "カージャの流浪人": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、The Bulwark、Scalding Spearのステッチャーまたはハンター",
+   "howToGet": "闘技場の入り口、巨壁、熱砂の槍の縫製師または狩人",
    "origin": "base",
    "armorType": "Trapper",
    "statsLevel": null,
@@ -1054,10 +1054,10 @@
     ]
    }
   },
-  "Oseram Wayfarer": {
+  "オセラムの旅人": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "Plainsong、The Maw of the Arenaのステッチャーまたはハンター",
+   "howToGet": "歌の平原、闘技場の入り口の縫製師または狩人",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -1196,10 +1196,10 @@
     ]
    }
   },
-  "Tenakth Dragoon": {
+  "テナークスの竜機兵": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Fall's Edge、Legacy's Landfallのステッチャーまたはハンター",
+   "howToGet": "滝の切れ目、亡びの地の縫製師または狩人",
    "origin": "base",
    "armorType": "Machine Master",
    "statsLevel": null,
@@ -1389,10 +1389,10 @@
     ]
    }
   },
-  "Carja Trader": {
+  "カージャの商人": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Tide's Reach、Legacy's Landfallのステッチャーまたはハンター",
+   "howToGet": "潮の岬、亡びの地の縫製師または狩人",
    "origin": "base",
    "armorType": "Trapper",
    "statsLevel": null,
@@ -1582,10 +1582,10 @@
     ]
    }
   },
-  "Tenakth Skirmisher": {
+  "テナークスの遊撃兵": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Scalding Spear、終盤の拠点付近のステッチャーまたはハンター",
+   "howToGet": "熱砂の槍、終盤の拠点付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -1786,10 +1786,10 @@
     ]
    }
   },
-  "Nora Thunder Warrior": {
+  "ノラ族の雷": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -2012,10 +2012,10 @@
     ]
    }
   },
-  "Tenakth Marauder": {
+  "テナークスの突撃兵": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、終盤の拠点付近のステッチャーまたはハンター",
+   "howToGet": "とげの沼沢、終盤の拠点付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -2205,10 +2205,10 @@
     ]
    }
   },
-  "Oseram Striker": {
+  "オセラムの義賊": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Hidden Emberのアバダンド；Fall's Edge、終盤の拠点付近のステッチャーまたはハンター",
+   "howToGet": "神秘の幻石のアバダンド；滝の切れ目、終盤の拠点付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -2398,10 +2398,10 @@
     ]
    }
   },
-  "Tenakth Sky Climber": {
+  "テナークスの空を飛びし者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "クエスト報酬: First to Fly",
+   "howToGet": "クエスト報酬: 最初に飛んだのは？",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -2591,10 +2591,10 @@
     ]
    }
   },
-  "Tenakth Vanquisher": {
+  "テナークスの征服者": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -2817,10 +2817,10 @@
     ]
    }
   },
-  "Tenakth Recon": {
+  "テナークスの斥候": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、終盤の拠点付近のステッチャーまたはハンター",
+   "howToGet": "とげの沼沢、終盤の拠点付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Machine Master",
    "statsLevel": null,
@@ -3010,10 +3010,10 @@
     ]
    }
   },
-  "Tenakth Tactician": {
+  "テナークスの策士": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Thornmarshのステッチャーまたはハンター",
+   "howToGet": "とげの沼沢の縫製師または狩人",
    "origin": "base",
    "armorType": "Machine Master",
    "statsLevel": null,
@@ -3236,10 +3236,10 @@
     ]
    }
   },
-  "Nora Tracker": {
+  "ノラの追跡者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、終盤の拠点付近のステッチャーまたはハンター",
+   "howToGet": "とげの沼沢、終盤の拠点付近の縫製師または狩人",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -3429,10 +3429,10 @@
     ]
    }
   },
-  "Utaru Winterweave": {
+  "ウタルの雪編み": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Thornmarshのステッチャーまたはハンター",
+   "howToGet": "とげの沼沢の縫製師または狩人",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -3655,10 +3655,10 @@
     ]
    }
   },
-  "Carja Stalker Elite": {
+  "カージャ・ストーカー（精鋭）": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": "Trapper",
    "statsLevel": null,
@@ -3881,10 +3881,10 @@
     ]
    }
   },
-  "Oseram Artificer": {
+  "オセラムの熟練工": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "ゲーム内のすべてのサルベージ依頼を完了",
+   "howToGet": "ゲーム内の回収契約をすべて完了",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -4108,10 +4108,10 @@
    },
    "image": "img/items/armadura-1-10541.webp"
   },
-  "Fire Hunter Bow": {
+  "炎の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
-   "howToGet": "Chainscrape、Hunting Grounds: The Dauntのハンター",
+   "howToGet": "チェーンスクレイプ、狩場：恐れの谷の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -4189,10 +4189,10 @@
     }
    ]
   },
-  "Pyre Hunter Bow": {
+  "火攻めの狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、The Bulwarkのハンター",
+   "howToGet": "闘技場の入り口、巨壁の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -4336,10 +4336,10 @@
     }
    ]
   },
-  "Frost Hunter Bow": {
+  "氷の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Hunting Grounds: Sheerside Mountains、LATOPOLIS付近のハンター",
+   "howToGet": "歌の平原、狩場：絶壁の山脈、LATOPOLIS付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -4493,10 +4493,10 @@
     }
    ]
   },
-  "Marshal Hunter Bow": {
+  "勇士の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -4694,10 +4694,10 @@
     }
    ]
   },
-  "Death-Seeker's Shadow": {
+  "宿怨の使者の影": {
    "category": "Hunter Bow",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -4930,10 +4930,10 @@
     }
    ]
   },
-  "The Sun Scourge": {
+  "太陽の災い": {
    "category": "Hunter Bow",
    "rarity": "Legendary",
-   "howToGet": "すべての反逆者キャンプのミッションを完了",
+   "howToGet": "すべての逆賊の野営地ミッションを完了",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5168,10 +5168,10 @@
     }
    ]
   },
-  "Swift Warrior Bow": {
+  "敏速の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Uncommon",
-   "howToGet": "Barren Lightのハンター",
+   "howToGet": "焦土の光の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5269,10 +5269,10 @@
     }
    ]
   },
-  "Melee Warrior Bow": {
+  "近接の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Rare",
-   "howToGet": "Thornmarsh、Scalding Spearのハンター",
+   "howToGet": "とげの沼沢、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5422,10 +5422,10 @@
     }
    ]
   },
-  "Acid Warrior Bow": {
+  "酸の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Carja Campのハンター",
+   "howToGet": "歌の平原、カージャの野営地の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5556,10 +5556,10 @@
     }
    ]
   },
-  "Frostbite Warrior Bow": {
+  "氷結の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Rare",
-   "howToGet": "The Bulwark、拠点付近、Scalding Spearのハンター",
+   "howToGet": "巨壁、拠点付近、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5700,10 +5700,10 @@
     }
    ]
   },
-  "Shock Warrior Bow": {
+  "雷の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Uncommon",
-   "howToGet": "Hunting Grounds: The Dauntの管理人に話しかける",
+   "howToGet": "狩場：恐れの谷の狩場の番人に話しかける",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -5787,10 +5787,10 @@
     }
    ]
   },
-  "Adhesive Warrior Bow": {
+  "粘着の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Very Rare",
-   "howToGet": "Hidden Emberのアバダンド；Lowland's Pathのハンター",
+   "howToGet": "神秘の幻石のアバダンド；沼地の道の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -5974,10 +5974,10 @@
     }
    ]
   },
-  "Firestorm Warrior Bow": {
+  "炎嵐の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Very Rare",
-   "howToGet": "クエスト報酬: The Gate of the Vanquished",
+   "howToGet": "クエスト報酬: 征服者の門",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -5985,10 +5985,10 @@
    "note": null,
    "image": "img/items/icono-1-2111.webp"
   },
-  "Carja's Bane": {
+  "カージャの破滅": {
    "category": "Warrior Bow",
    "rarity": "Legendary",
-   "howToGet": "4つのガントレットランをすべて完了",
+   "howToGet": "4つの機乗走をすべて完了",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -6209,10 +6209,10 @@
     }
    ]
   },
-  "Knockdown Sharpshot Bow": {
+  "膝折りの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Uncommon",
-   "howToGet": "Barren Lightのハンター",
+   "howToGet": "焦土の光の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -6314,10 +6314,10 @@
     }
    ]
   },
-  "Cleaving Sharpshot Bow": {
+  "切り裂きの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Rare",
-   "howToGet": "クエスト「The Broken Sky」中にデッカから贈られる",
+   "howToGet": "クエスト「開かれた空」中にデッカから贈られる",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -6325,10 +6325,10 @@
    "note": null,
    "image": "img/items/icono-55751-0.webp"
   },
-  "Exacting Sharpshot Bow": {
+  "精密の長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Rare",
-   "howToGet": "The Bulwark、Cliffwatchのハンター",
+   "howToGet": "巨壁、崖の見晴らしの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -6491,10 +6491,10 @@
     }
    ]
   },
-  "Glowblast Sharpshot Bow": {
+  "グロウブラストの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Very Rare",
-   "howToGet": "The Raintrace、Thornmarsh、終盤の拠点付近のハンター",
+   "howToGet": "雨の足跡、とげの沼沢、終盤の拠点付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -6692,10 +6692,10 @@
     }
    ]
   },
-  "Forgefall": {
+  "フォージフォール": {
    "category": "Sharpshot Bow",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -6930,10 +6930,10 @@
     }
    ]
   },
-  "Explosive Blastsling": {
+  "爆発のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Uncommon",
-   "howToGet": "Barren Lightのハンター",
+   "howToGet": "焦土の光の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -7021,10 +7021,10 @@
     }
    ]
   },
-  "Icefire Blastsling": {
+  "氷炎のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、The Bulwarkのハンター",
+   "howToGet": "闘技場の入り口、巨壁の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -7168,10 +7168,10 @@
     }
    ]
   },
-  "Siege Blastsling": {
+  "制圧のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Rare",
-   "howToGet": "Thornmarsh、Scalding Spearのハンター",
+   "howToGet": "とげの沼沢、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -7315,10 +7315,10 @@
     }
    ]
   },
-  "Barrage Blastsling": {
+  "弾幕のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Very Rare",
-   "howToGet": "Lowland's Pathのハンター",
+   "howToGet": "沼地の道の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -7504,10 +7504,10 @@
     }
    ]
   },
-  "Rampart Blastsling": {
+  "防壁のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Very Rare",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -7705,10 +7705,10 @@
     }
    ]
   },
-  "Corrosive Blastsling": {
+  "腐食のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、Scalding Spear、終盤の拠点付近のハンター",
+   "howToGet": "とげの沼沢、熱砂の槍、終盤の拠点付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -7716,7 +7716,7 @@
    "note": null,
    "image": "img/items/icono-1-2547.webp"
   },
-  "Wings of the Ten": {
+  "テンの翼": {
    "category": "Blastsling",
    "rarity": "Legendary",
    "howToGet": "ゲーム内のブラックボックス12個をすべて集める",
@@ -7727,10 +7727,10 @@
    "note": null,
    "image": "img/items/icono-1-4340.webp"
   },
-  "Explosive Tripcaster": {
+  "爆発のトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Uncommon",
-   "howToGet": "Barren Light、Hunting Grounds: The Dauntのハンター",
+   "howToGet": "焦土の光、狩場：恐れの谷の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -7808,10 +7808,10 @@
     }
    ]
   },
-  "Forgefire Tripcaster": {
+  "フォージファイア・トラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Rare",
-   "howToGet": "Plainsong、LATOPOLIS付近のハンター",
+   "howToGet": "歌の平原、LATOPOLIS付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -7952,10 +7952,10 @@
     }
    ]
   },
-  "Beamwire Tripcaster": {
+  "ビームワイヤー・トラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、Scalding Spearのハンター",
+   "howToGet": "闘技場の入り口、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -8096,10 +8096,10 @@
     }
    ]
   },
-  "Perimeter Tripcaster": {
+  "境界のトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Very Rare",
-   "howToGet": "クエスト報酬: Blood for Blood",
+   "howToGet": "クエスト報酬: 血には血を",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -8107,10 +8107,10 @@
    "note": null,
    "image": "img/items/icono-1-1665.webp"
   },
-  "Delver Tripcaster": {
+  "発掘屋のトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Very Rare",
-   "howToGet": "Fall's Edgeのハンター",
+   "howToGet": "滝の切れ目の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -8292,10 +8292,10 @@
     }
    ]
   },
-  "Tinker's Pride": {
+  "鍛冶師の誇り": {
    "category": "Tripcaster",
    "rarity": "Legendary",
-   "howToGet": "12か所の狩猟場の試練すべてでフルストライプを獲得",
+   "howToGet": "12か所の狩場の試練すべてでフルストライプを獲得",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -8516,10 +8516,10 @@
     }
    ]
   },
-  "Ropecaster": {
+  "ロープキャスター": {
    "category": "Ropecaster",
    "rarity": "Uncommon",
-   "howToGet": "Barren Light、Hunting Grounds: The Dauntのハンター",
+   "howToGet": "焦土の光、狩場：恐れの谷の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -8598,10 +8598,10 @@
     }
    ]
   },
-  "Eventide Ropecaster": {
+  "夕闇のロープキャスター": {
    "category": "Ropecaster",
    "rarity": "Rare",
-   "howToGet": "Salt Biteのハンター",
+   "howToGet": "塩の傷の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -8745,10 +8745,10 @@
     }
    ]
   },
-  "Canister Ropecaster": {
+  "キャニスターロープキャスター": {
    "category": "Ropecaster",
    "rarity": "Rare",
-   "howToGet": "Hunting Grounds: Plainsong、The Bulwark、Cliffwatchのハンター",
+   "howToGet": "狩場：歌の平原、巨壁、崖の見晴らしの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -8902,10 +8902,10 @@
     }
    ]
   },
-  "Elite Ropecaster": {
+  "ロープキャスター（精鋭）": {
    "category": "Ropecaster",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、終盤の拠点付近のハンター",
+   "howToGet": "とげの沼沢、終盤の拠点付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -9087,10 +9087,10 @@
     }
    ]
   },
-  "Slicing Shredder Gauntlet": {
+  "断ち切りのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Rare",
-   "howToGet": "Barren Light、Plainsong、Hunting Grounds: Sheerside Mountains、LATOPOLIS付近のハンター",
+   "howToGet": "焦土の光、歌の平原、狩場：絶壁の山脈、LATOPOLIS付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -9250,10 +9250,10 @@
     }
    ]
   },
-  "Ironeater Shredder Gauntlet": {
+  "鉄食いのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Rare",
-   "howToGet": "Salt Bite、The Bulwark、Scalding Spearのハンター",
+   "howToGet": "塩の傷、巨壁、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -9409,10 +9409,10 @@
     }
    ]
   },
-  "Ripsteel Shredder Gauntlet": {
+  "リップスティールのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Very Rare",
-   "howToGet": "Tide's Reachのハンター",
+   "howToGet": "潮の岬の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -9596,10 +9596,10 @@
     }
    ]
   },
-  "Thunderbolt Shredder Gauntlet": {
+  "雷電のシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Very Rare",
-   "howToGet": "Hidden Emberのアバダンド；The Raintrace、Thornmarshのハンター",
+   "howToGet": "神秘の幻石のアバダンド；雨の足跡、とげの沼沢の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -9797,10 +9797,10 @@
     }
    ]
   },
-  "Ancestor's Return": {
+  "始祖の帰還のガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Legendary",
-   "howToGet": "遺跡の装飾品9個を集めて、Dunehollowのステマーに渡す",
+   "howToGet": "遺物が眠る遺跡のオーナメント9個を集めて、虚空の砂丘のステマーに渡す",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -10036,10 +10036,10 @@
     }
    ]
   },
-  "Hammerburst Boltblaster": {
+  "槌撃のボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Rare",
-   "howToGet": "Stone Crest、The Bulwarkのハンター",
+   "howToGet": "石の峰、巨壁の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -10193,10 +10193,10 @@
     }
    ]
   },
-  "Icestorm Boltblaster": {
+  "氷嵐のボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Very Rare",
-   "howToGet": "Hidden Emberのアバダンド；Thornmarsh、終盤の拠点付近のハンター",
+   "howToGet": "神秘の幻石のアバダンド；とげの沼沢、終盤の拠点付近の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -10408,10 +10408,10 @@
     }
    ]
   },
-  "The Blast Forge": {
+  "ブラストフォージ": {
    "category": "Boltblaster",
    "rarity": "Legendary",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -10646,10 +10646,10 @@
     }
    ]
   },
-  "Impact Spike Thrower": {
+  "衝撃のスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Uncommon",
-   "howToGet": "Barren Lightのサルベージ依頼をすべて完了",
+   "howToGet": "焦土の光の回収契約をすべて完了",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -10657,10 +10657,10 @@
    "note": null,
    "image": "img/items/icono-43234-0.webp"
   },
-  "Bellowblast Spike Thrower": {
+  "岩盤砕きのスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Rare",
-   "howToGet": "Stone Crest、The Bulwarkのハンター",
+   "howToGet": "石の峰、巨壁の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -10814,10 +10814,10 @@
     }
    ]
   },
-  "Glowblast Spike Thrower": {
+  "グロウブラストのスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Very Rare",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -11015,10 +11015,10 @@
     }
    ]
   },
-  "Vindicator Spike Thrower": {
+  "立証者のスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Very Rare",
-   "howToGet": "The Raintraceのサルベージ依頼「Reinforced Components」を完了",
+   "howToGet": "雨の足跡の回収契約「補強部品」を完了",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -11026,10 +11026,10 @@
    "note": null,
    "image": "img/items/icono-56975-0.webp"
   },
-  "The Skykiller": {
+  "空殺し": {
    "category": "Spike Thrower",
    "rarity": "Legendary",
-   "howToGet": "クエスト報酬: The Way Home",
+   "howToGet": "クエスト報酬: 故郷への道",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -11264,7 +11264,7 @@
     }
    ]
   },
-  "Hunter Bow": {
+  "狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
    "howToGet": "最初から所持",
@@ -11351,10 +11351,10 @@
     }
    ]
   },
-  "Slicing Hunter Bow": {
+  "断ち切りの狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Scalding Spearのハンター",
+   "howToGet": "歌の平原、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -11492,10 +11492,10 @@
     }
    ]
   },
-  "Sun-Touched Hunter Bow": {
+  "日照の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Thornmarsh、Scalding Spearのハンター",
+   "howToGet": "歌の平原、とげの沼沢、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -11653,10 +11653,10 @@
     }
    ]
   },
-  "Lightning Hunter Bow": {
+  "稲妻の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト23: Need to Know",
+   "howToGet": "サイドクエスト23: 知るべきこと",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -11664,10 +11664,10 @@
    "note": null,
    "image": "img/items/icono-1-2535.webp"
   },
-  "Sunshot Hunter Bow": {
+  "太陽の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "The Stillsandsのサルベージ依頼をすべて完了",
+   "howToGet": "静かなる砂の回収契約をすべて完了",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -11675,10 +11675,10 @@
    "note": null,
    "image": "img/items/icono-1-2535.webp"
   },
-  "Berserker Hunter Bow": {
+  "凶暴の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "The Greenhouseにある上質な隠し場所",
+   "howToGet": "グリーンハウスにある上質な隠し場所",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -11832,10 +11832,10 @@
     }
    ]
   },
-  "Seeker Hunter Bow": {
+  "使者の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "Fall's Edge、拠点付近（終盤）のハンター",
+   "howToGet": "滝の切れ目、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -12045,10 +12045,10 @@
     }
    ]
   },
-  "Purgewater Hunter Bow": {
+  "呼水の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Rare",
-   "howToGet": "The Raintrace、Scalding Spearのハンター",
+   "howToGet": "雨の足跡、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -12202,10 +12202,10 @@
     }
    ]
   },
-  "Vanguard Hunter Bow": {
+  "ヴァンガードの狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、Scalding Spear、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、熱砂の槍、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -12389,10 +12389,10 @@
     }
    ]
   },
-  "Wildfire Hunter Bow": {
+  "野火の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、Scalding Spear、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、熱砂の槍、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -12604,10 +12604,10 @@
     }
    ]
   },
-  "Tears of the Land-god": {
+  "大地の神の涙": {
    "category": "Hunter Bow",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -12842,10 +12842,10 @@
     }
    ]
   },
-  "Carja Behemoth Short Bow": {
+  "カージャ族ベヒーモスの短弓": {
    "category": "Warrior Bow",
    "rarity": "Uncommon",
-   "howToGet": "予約特典または特別版（スペシャル、デジタルデラックス、コレクターズ、リガラ）。現在は入手不可",
+   "howToGet": "予約特典または特別版（スペシャル、デジタルデラックス、コレクターズ、レガーラ）。現在は入手不可",
    "origin": "preorder",
    "armorType": null,
    "statsLevel": "max",
@@ -12955,10 +12955,10 @@
     }
    ]
   },
-  "Warrior Bow": {
+  "戦弓": {
    "category": "Warrior Bow",
    "rarity": "Uncommon",
-   "howToGet": "Chainscrapeのハンター",
+   "howToGet": "チェーンスクレイプの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -13042,10 +13042,10 @@
     }
    ]
   },
-  "Shearing Warrior Bow": {
+  "切断の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Carja Campのハンター",
+   "howToGet": "歌の平原、カージャの野営地の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -13191,10 +13191,10 @@
     }
    ]
   },
-  "Deathrattle Warrior Bow": {
+  "断末魔の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -13408,10 +13408,10 @@
     }
    ]
   },
-  "Renegade Warrior Bow": {
+  "反逆の戦弓": {
    "category": "Warrior Bow",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -13609,10 +13609,10 @@
     }
    ]
   },
-  "Rain of Sparks": {
+  "火花の雨": {
    "category": "Warrior Bow",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -13833,10 +13833,10 @@
     }
    ]
   },
-  "Sharpshot Bow": {
+  "長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Uncommon",
-   "howToGet": "Chainscrapeのハンター",
+   "howToGet": "チェーンスクレイプの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -13924,10 +13924,10 @@
     }
    ]
   },
-  "KueKue's Sharpshot Bow": {
+  "キューの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Uncommon",
-   "howToGet": "サブクエスト9: The Roots that Bind",
+   "howToGet": "サイドクエスト9: 根が張りし地",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -13935,10 +13935,10 @@
    "note": null,
    "image": "img/items/icono-42417-0.webp"
   },
-  "Hardweave Sharpshot Bow": {
+  "硬編みの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Rare",
-   "howToGet": "Plainsong、Hunting Grounds: Plainsong、Carja Campのハンター",
+   "howToGet": "歌の平原、狩場：歌の平原、カージャの野営地の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -14082,10 +14082,10 @@
     }
    ]
   },
-  "Delta Sharpshot Bow": {
+  "デルタの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -14281,10 +14281,10 @@
     }
    ]
   },
-  "Piercing Sharpshot Bow": {
+  "貫きの長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Rare",
-   "howToGet": "Rebel Camp: The Hive Command Centerにある上質な隠し場所",
+   "howToGet": "逆賊の野営地：巣の指揮所にある上質な隠し場所",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -14443,10 +14443,10 @@
     }
    ]
   },
-  "Regalla's Wrath": {
+  "レガーラの怒り": {
    "category": "Sharpshot Bow",
    "rarity": "Very Rare",
-   "howToGet": "メインクエスト16: The Wings of the Tenでリガラを倒す",
+   "howToGet": "メインクエスト16: テンの翼でレガーラを倒す",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -14454,10 +14454,10 @@
    "note": null,
    "image": "img/items/icono-1-4182.webp"
   },
-  "Warden Sharpshot Bow": {
+  "番人の長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Very Rare",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -14661,10 +14661,10 @@
     }
    ]
   },
-  "Iriv's Downfall": {
+  "イリヴの失脚": {
    "category": "Sharpshot Bow",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -14899,10 +14899,10 @@
     }
    ]
   },
-  "Frost Blastsling": {
+  "氷のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Uncommon",
-   "howToGet": "メインクエスト1: Reach for the Stars",
+   "howToGet": "メインクエスト1: 星々を目指すもの",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -14986,7 +14986,7 @@
     }
    ]
   },
-  "Nora Thunder Sling": {
+  "ノラ族雷のスリング": {
    "category": "Blastsling",
    "rarity": "Uncommon",
    "howToGet": "予約特典または特別版。現在は入手不可",
@@ -15093,10 +15093,10 @@
     }
    ]
   },
-  "Adhesive Blastsling": {
+  "粘着のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Uncommon",
-   "howToGet": "おつかい8: The OldgrowthのLao",
+   "howToGet": "サブクエスト8: 古の森のLao",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -15174,10 +15174,10 @@
     }
    ]
   },
-  "Cloudburst Blastsling": {
+  "雲散のブラストスリング": {
    "category": "Blastsling",
    "rarity": "Rare",
-   "howToGet": "Camp Nowhereのハンター",
+   "howToGet": "僻地キャンプの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -15321,10 +15321,10 @@
     }
    ]
   },
-  "Legacy's Reach": {
+  "遺産の手": {
    "category": "Blastsling",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -15559,10 +15559,10 @@
     }
    ]
   },
-  "Shock Tripcaster": {
+  "雷のトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Uncommon",
-   "howToGet": "メインクエスト3: To the Brink",
+   "howToGet": "メインクエスト3: 国境地帯",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -15646,10 +15646,10 @@
     }
    ]
   },
-  "Guardian Tripcaster": {
+  "守護者のトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Rare",
-   "howToGet": "サブクエスト19: Drowned Hopes",
+   "howToGet": "サイドクエスト19: 沈んだ希望",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -15763,10 +15763,10 @@
     }
    ]
   },
-  "Glowblast Tripcaster": {
+  "グロウブラストのトラップキャスター": {
    "category": "Tripcaster",
    "rarity": "Very Rare",
-   "howToGet": "Tide's Reach、拠点付近（終盤）のハンターと行商人",
+   "howToGet": "潮の岬、拠点付近（終盤）の狩人と行商人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -15948,10 +15948,10 @@
     }
    ]
   },
-  "All-Mother's Blessing": {
+  "大いなる母の祝福": {
    "category": "Tripcaster",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -16156,10 +16156,10 @@
     }
    ]
   },
-  "Anchor Ropecaster": {
+  "錨のロープキャスター": {
    "category": "Ropecaster",
    "rarity": "Rare",
-   "howToGet": "Scalding Spearのハンター",
+   "howToGet": "熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -16288,10 +16288,10 @@
     }
    ]
   },
-  "Elite Canister Ropecaster": {
+  "キャニスターロープキャスター（精鋭）": {
    "category": "Ropecaster",
    "rarity": "Very Rare",
-   "howToGet": "おつかい16: The Souvenir",
+   "howToGet": "サブクエスト16: 土産",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -16487,10 +16487,10 @@
     }
    ]
   },
-  "Boomer's Shredder Gauntlet": {
+  "ブーマーのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Rare",
-   "howToGet": "サブクエスト20: Boom or BustのBoomer",
+   "howToGet": "サイドクエスト20: 危険を冒してでものブーマー",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -16646,10 +16646,10 @@
     }
    ]
   },
-  "Piercing Shredder Gauntlet": {
+  "貫きのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Rare",
-   "howToGet": "Thornmarsh、Scalding Spearのハンター",
+   "howToGet": "とげの沼沢、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -16795,10 +16795,10 @@
     }
    ]
   },
-  "Sunhawk Shredder Gauntlet": {
+  "太陽のタカのシュレッダーガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト18: In the Fog",
+   "howToGet": "サイドクエスト18: 霧の中で",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -16982,10 +16982,10 @@
     }
    ]
   },
-  "The Final Chapter": {
+  "終章のガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -17221,10 +17221,10 @@
     }
    ]
   },
-  "Shock Boltblaster": {
+  "雷のボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Rare",
-   "howToGet": "拠点付近、Scalding Spearのハンター",
+   "howToGet": "拠点付近、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -17372,10 +17372,10 @@
     }
    ]
   },
-  "Puncturing Boltblaster": {
+  "貫きのボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Rare",
-   "howToGet": "The Greenswellの「Speedy Lancehorns」サルベージ依頼",
+   "howToGet": "緑の丘の回収契約「素早いランスホーン」",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -17383,10 +17383,10 @@
    "note": null,
    "image": "img/items/icono-1-1533.webp"
   },
-  "Plasma Boltblaster": {
+  "プラズマのボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Rare",
-   "howToGet": "Sheerside Mountains、Scalding Spearのハンター",
+   "howToGet": "絶壁の山脈、熱砂の槍の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -17530,10 +17530,10 @@
     }
    ]
   },
-  "Skystrike Boltblaster": {
+  "空撃のボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト25: The Valley of the Fallen",
+   "howToGet": "サイドクエスト25: 退廃の谷",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -17745,10 +17745,10 @@
     }
    ]
   },
-  "Relentless Boltblaster": {
+  "無慈悲のボルトブラスター": {
    "category": "Boltblaster",
    "rarity": "Very Rare",
-   "howToGet": "アリーナの景品係",
+   "howToGet": "アリーナの報酬管理人",
    "origin": "arena",
    "armorType": null,
    "statsLevel": "max",
@@ -17952,10 +17952,10 @@
     }
    ]
   },
-  "Brawlbreaker": {
+  "ブロウルブレイカー": {
    "category": "Boltblaster",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -18196,10 +18196,10 @@
     }
    ]
   },
-  "Prototype Spike Thrower": {
+  "試作型スパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Uncommon",
-   "howToGet": "おつかい3: A Bigger BoomのDelah",
+   "howToGet": "サブクエスト3: もっと大きなドカーンのデラー",
    "origin": "base",
    "armorType": null,
    "statsLevel": null,
@@ -18283,10 +18283,10 @@
     }
    ]
   },
-  "Scalding Spike Thrower": {
+  "灼熱のスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、Camp Nowhereのハンター",
+   "howToGet": "闘技場の入り口、僻地キャンプの狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -18438,10 +18438,10 @@
     }
    ]
   },
-  "Spinthorn Spike Thrower": {
+  "ねじりトゲのスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Rare",
-   "howToGet": "サブクエスト11: Signal Spike",
+   "howToGet": "サイドクエスト11: 言葉のトゲ",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -18613,10 +18613,10 @@
     }
    ]
   },
-  "Pulverizing Spike Thrower": {
+  "粉砕のスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の狩人",
    "origin": "base",
    "armorType": null,
    "statsLevel": "max",
@@ -18814,10 +18814,10 @@
     }
    ]
   },
-  "Defiance": {
+  "反抗": {
    "category": "Spike Thrower",
    "rarity": "Legendary",
-   "howToGet": "商人（チャンピオンのトークンで購入、ニューゲーム＋のみ）",
+   "howToGet": "商人（闘士の証で購入、ニューゲーム＋のみ）",
    "origin": "ngplus",
    "armorType": null,
    "statsLevel": "max",
@@ -19040,7 +19040,7 @@
     }
    ]
   },
-  "Nora Anointed": {
+  "ノラの申し子": {
    "category": "Outfit",
    "rarity": "Uncommon",
    "howToGet": "最初から所持",
@@ -19133,7 +19133,7 @@
     ]
    }
   },
-  "Nora Thunder Elite": {
+  "ノラ族の雷（精鋭）": {
    "category": "Outfit",
    "rarity": "Uncommon",
    "howToGet": "特別版が必要。現在は入手不可",
@@ -19235,10 +19235,10 @@
     ]
    }
   },
-  "Nora Valiant": {
+  "勇敢なるノラ": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Lowland's Path、Legacy's Landfall、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "沼地の道、亡びの地、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -19428,10 +19428,10 @@
     ]
    }
   },
-  "Tenakth Reaver": {
+  "テナークスの略奪者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト24: The Blood Choke",
+   "howToGet": "サイドクエスト24: 血の喘ぎ",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -19622,10 +19622,10 @@
    },
    "image": "img/items/armadura-1-4129.webp"
   },
-  "Sobeck's Raiment": {
+  "ソベックの装束": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "メインクエスト13: Faro's Tomb",
+   "howToGet": "メインクエスト13: ファロの墓",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -19829,10 +19829,10 @@
     ]
    }
   },
-  "Utaru Thresher": {
+  "ウタルの脱穀者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Scalding Spear、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "熱砂の槍、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Hunter",
    "statsLevel": null,
@@ -20022,7 +20022,7 @@
     ]
    }
   },
-  "Carja Behemoth Elite": {
+  "カージャ族のベヒーモス（精鋭）": {
    "category": "Outfit",
    "rarity": "Uncommon",
    "howToGet": "特別版が必要。現在は入手不可",
@@ -20124,10 +20124,10 @@
     ]
    }
   },
-  "Oseram Arrow Breaker": {
+  "オセラムの矢弾壊し": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "The Maw of the Arena、The Bulwark、Scalding Spearのステッチャーまたはハンター",
+   "howToGet": "闘技場の入り口、巨壁、熱砂の槍の縫製師または狩人",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -20280,10 +20280,10 @@
     ]
    }
   },
-  "Oseram Forester": {
+  "オセラムの森林学者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "クエスト「Breaking Even」のPorguf's Lockboxの隣にある上質な隠し場所",
+   "howToGet": "クエスト「埋め合わせ」のポルガフの鍵付きの箱の隣にある上質な隠し場所",
    "origin": "base",
    "armorType": "Warrior",
    "statsLevel": null,
@@ -20473,10 +20473,10 @@
     ]
    }
   },
-  "Nora Champion": {
+  "ノラの闘士": {
    "category": "Outfit",
    "rarity": "Uncommon",
-   "howToGet": "サブクエスト4: The Bristlebacks",
+   "howToGet": "サイドクエスト4: ブリッスルバック",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -20566,10 +20566,10 @@
     ]
    }
   },
-  "Utaru Harvester": {
+  "ウタルの収穫者": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "Plainsong、The Bulwark、Scalding Spearのステッチャーまたはハンター",
+   "howToGet": "歌の平原、巨壁、熱砂の槍の縫製師または狩人",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -20708,10 +20708,10 @@
     ]
    }
   },
-  "Utaru Warden": {
+  "ウタルの番人": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト22: The Second Verseの後、Zoに話しかける",
+   "howToGet": "サイドクエスト22: 歌い継ぐためにの後、ゾーに話しかける",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -20901,10 +20901,10 @@
     ]
    }
   },
-  "Utaru Hardweave": {
+  "ウタルの硬編み": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Lowland's Path、Thornmarsh、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "沼地の道、とげの沼沢、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Infiltrator",
    "statsLevel": null,
@@ -21083,7 +21083,7 @@
     ]
    }
   },
-  "Nora Legacy": {
+  "ノラ族の伝承": {
    "category": "Outfit",
    "rarity": "Uncommon",
    "howToGet": "予約特典",
@@ -21185,10 +21185,10 @@
     ]
    }
   },
-  "Tenakth Marshal": {
+  "テナークスの勇士": {
    "category": "Outfit",
    "rarity": "Rare",
-   "howToGet": "メインクエスト9: The Kulrut中の宝箱",
+   "howToGet": "メインクエスト9: カルラット中の宝箱",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -21337,10 +21337,10 @@
     ]
    }
   },
-  "Utaru Protector": {
+  "ウタルの守護者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト27: Forbidden Legacyの後、Alvaに話しかける",
+   "howToGet": "サイドクエスト27: 禁じられし遺産の後、アルヴァに話しかける",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -21530,10 +21530,10 @@
     ]
    }
   },
-  "Utaru Ritesinger": {
+  "ウタルの儀式の歌い手": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -21723,10 +21723,10 @@
     ]
    }
   },
-  "Oseram Vanguard": {
+  "オセラムのヴァンガード": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Legacy's Landfall、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "亡びの地、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Survivor",
    "statsLevel": null,
@@ -21916,10 +21916,10 @@
     ]
    }
   },
-  "Carja Behemoth Trapper": {
+  "カージャ族のベヒーモスの罠師": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Thornmarsh、拠点付近（終盤）のステッチャーまたはハンター",
+   "howToGet": "とげの沼沢、拠点付近（終盤）の縫製師または狩人",
    "origin": "base",
    "armorType": "Trapper",
    "statsLevel": null,
@@ -22109,10 +22109,10 @@
     ]
    }
   },
-  "Carja Blazon": {
+  "カージャの紋章": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Rebel Camp: Eastern Lieの司令部にある上質な隠し場所",
+   "howToGet": "逆賊の野営地：東の軍営の指揮所にある上質な隠し場所",
    "origin": "base",
    "armorType": "Trapper",
    "statsLevel": null,
@@ -22202,10 +22202,10 @@
     ]
    }
   },
-  "Utaru Gravesinger": {
+  "ウタルの祈り手": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "Tide's Reach、Legacy's Landfallのステッチャーまたはハンター",
+   "howToGet": "潮の岬、亡びの地の縫製師または狩人",
    "origin": "base",
    "armorType": "Mixed Gear",
    "statsLevel": null,
@@ -22395,10 +22395,10 @@
     ]
    }
   },
-  "Tenakth Vindicator": {
+  "テナークスの立証者": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "サブクエスト6: The Deluge",
+   "howToGet": "サイドクエスト6: 土砂崩れ",
    "origin": "base",
    "armorType": "Mixed Gear",
    "statsLevel": null,
@@ -22600,10 +22600,10 @@
    },
    "image": "img/items/armadura-1-10281.webp"
   },
-  "Tenakth High Marshal": {
+  "テナークスの高潔な勇士": {
    "category": "Outfit",
    "rarity": "Very Rare",
-   "howToGet": "メインクエスト16: The Wings of the Tenでリガラを見逃す",
+   "howToGet": "メインクエスト16: テンの翼でレガーラを見逃す",
    "origin": "base",
    "armorType": "Mixed Gear",
    "statsLevel": null,
@@ -22794,10 +22794,10 @@
    },
    "image": "img/items/armadura-1-3161.webp"
   },
-  "The Emperor's Reign": {
+  "皇帝の治世": {
    "category": "Hunter Bow",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -23000,10 +23000,10 @@
     }
    ]
   },
-  "Eye of the Storm": {
+  "台風の目": {
    "category": "Warrior Bow",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -23204,10 +23204,10 @@
     }
    ]
   },
-  "The Tie That Binds": {
+  "固い絆": {
    "category": "Ropecaster",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -23410,10 +23410,10 @@
     }
    ]
   },
-  "Specter Gauntlet": {
+  "スペクターガントレット": {
    "category": "Special",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores（DLC）",
+   "howToGet": "焦熱の海辺（DLC）",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": null,
@@ -23425,10 +23425,10 @@
    "note": "自分で撮影したスクリーンショット。ゼニス武器の一種で、標的にマークを付け、破片が追尾します。強化には特別な部品が必要です。",
    "image": "img/items/icono-53997-0.webp"
   },
-  "Gravesinger's Lament": {
+  "祈り手の嘆き": {
    "category": "Sharpshot Bow",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -23629,10 +23629,10 @@
     }
    ]
   },
-  "Last Argument": {
+  "最後の論争": {
    "category": "Spike Thrower",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores（DLC）: 商人には並んでおらず、入手元は未確認",
+   "howToGet": "焦熱の海辺（DLC）: 商人には並んでおらず、入手元は未確認",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -23845,10 +23845,10 @@
     }
    ]
   },
-  "Skyhammer": {
+  "空の槌": {
    "category": "Blastsling",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores（DLC）: 商人には並んでおらず、入手元は未確認",
+   "howToGet": "焦熱の海辺（DLC）: 商人には並んでおらず、入手元は未確認",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -24051,10 +24051,10 @@
     }
    ]
   },
-  "Eternal Vengeance": {
+  "永遠の恨み": {
    "category": "Boltblaster",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -24267,10 +24267,10 @@
     }
    ]
   },
-  "Distant Thunder": {
+  "遠雷のガントレット": {
    "category": "Shredder Gauntlet",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 3000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 3000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": "max",
@@ -24477,7 +24477,7 @@
   "Tow Bow": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
-   "howToGet": "Fleet's End付近の宝箱（Burning Shores）",
+   "howToGet": "船団の果て付近の宝箱（焦熱の海辺）",
    "origin": "dlc",
    "armorType": null,
    "statsLevel": null,
@@ -24485,10 +24485,10 @@
    "note": "スクリーンショットなし。",
    "image": "img/items/icono-46652-0.webp"
   },
-  "Quen Marine": {
+  "クエンの海兵": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 2000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 2000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": "Infiltrator",
    "statsLevel": "max",
@@ -24697,10 +24697,10 @@
     ]
    }
   },
-  "Quen Commander": {
+  "クエンの司令官": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 2000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 2000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": "Warrior",
    "statsLevel": "base",
@@ -24712,7 +24712,7 @@
     "+1 レゾネーターダメージ",
     "強化で解放: +1 属性の槍、+1 回避；ウィーブスロット2個がロック中"
    ],
-   "note": "Burning Shoresで購入した時点（レベル0）のスクリーンショット: 最終的な数値はもっと高くなります。",
+   "note": "焦熱の海辺で購入した時点（レベル0）のスクリーンショット: 最終的な数値はもっと高くなります。",
    "image": "img/items/armadura-24867-0.webp",
    "upgrades": [
     {
@@ -24898,15 +24898,15 @@
     ]
    }
   },
-  "Quen Deadeye": {
+  "クエンの狙撃手": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores（DLC）: 商人には並んでおらず、入手元は未確認",
+   "howToGet": "焦熱の海辺（DLC）: 商人には並んでおらず、入手元は未確認",
    "origin": "dlc",
    "armorType": "Infiltrator",
    "statsLevel": null,
    "stats": [],
-   "note": "スクリーンショットなし・未確認: 外部の情報源にのみ登場し、Burning Shoresの商人には並んでいません。",
+   "note": "スクリーンショットなし・未確認: 外部の情報源にのみ登場し、焦熱の海辺の商人には並んでいません。",
    "image": "img/items/armadura-26342-15.webp",
    "upgrades": [
     {
@@ -25092,10 +25092,10 @@
     ]
    }
   },
-  "Nora Lookout": {
+  "ノラの物見": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores の商人: 2000 シャード + 8 Brimshine",
+   "howToGet": "焦熱の海辺の商人: 2000 シャード + 8 ブリムシャイン",
    "origin": "dlc",
    "armorType": "Survivor",
    "statsLevel": "base",
@@ -25108,7 +25108,7 @@
     "ロック中: +1 ドロップシールド容量、+1 起死回生",
     "ウィーブスロット2個がロック中"
    ],
-   "note": "Burning Shoresで購入した時点（レベル0）のスクリーンショット: ロックされたパークは強化すると解放され、数値も上がります。",
+   "note": "焦熱の海辺で購入した時点（レベル0）のスクリーンショット: ロックされたパークは強化すると解放され、数値も上がります。",
    "image": "img/items/armadura-27030-1.webp",
    "upgrades": [
     {
@@ -25294,15 +25294,15 @@
     ]
    }
   },
-  "Blacktide Quen Commander": {
+  "黒の潮流のクエン司令官": {
    "category": "Outfit",
    "rarity": "Legendary",
-   "howToGet": "Burning Shores（DLC）: 商人には並んでおらず、入手元は未確認",
+   "howToGet": "焦熱の海辺（DLC）: 商人には並んでおらず、入手元は未確認",
    "origin": "dlc",
    "armorType": "Warrior",
    "statsLevel": null,
    "stats": [],
-   "note": "スクリーンショットなし・未確認: 外部の情報源にのみ登場し、Burning Shoresの商人には並んでいません。",
+   "note": "スクリーンショットなし・未確認: 外部の情報源にのみ登場し、焦熱の海辺の商人には並んでいません。",
    "image": "img/items/armadura-24867-0.webp",
    "upgrades": [
     {
@@ -25488,7 +25488,7 @@
     ]
    }
   },
-  "Blacktide Sharpshot Bow": {
+  "黒の潮流の長弓": {
    "category": "Sharpshot Bow",
    "rarity": "Very Rare",
    "howToGet": "入手元は未確認",
@@ -25692,7 +25692,7 @@
     }
    ]
   },
-  "Heartshatter Spike Thrower": {
+  "心臓砕きのスパイクスローワー": {
    "category": "Spike Thrower",
    "rarity": "Rare",
    "howToGet": "入手元は未確認",
@@ -25863,7 +25863,7 @@
     }
    ]
   },
-  "Strongarm Hunter Bow": {
+  "剛腕の狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
    "howToGet": "入手元は未確認",
@@ -25971,7 +25971,7 @@
    ],
    "buyCost": []
   },
-  "Whisper Hunter Bow": {
+  "囁きの狩人の弓": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
    "howToGet": "入手元は未確認",
@@ -26074,7 +26074,7 @@
     }
    ]
   },
-  "Toy Bow": {
+  "おもちゃの弓": {
    "category": "Hunter Bow",
    "rarity": "Uncommon",
    "howToGet": "マップ中央、サンダージョー出現地点の東にある塔の宝箱（ジョーク武器）",
@@ -26096,9 +26096,9 @@
    "name": "バランス型ハンター",
    "summary": "序盤から機械の弱点を突ける武器を活かす、バランス型のビルドです。",
    "items": [
-    "Nora Sentinel",
-    "Fire Hunter Bow",
-    "Knockdown Sharpshot Bow"
+    "ノラの哨兵",
+    "炎の狩人の弓",
+    "膝折りの長弓"
    ],
    "weaponMods": [
     "炎ダメージ",
@@ -26131,9 +26131,9 @@
    "name": "槍と近接コンボ",
    "summary": "槍で戦う近接ビルド。距離が必要なときは戦弓とブラストスリングで対応します。",
    "items": [
-    "Oseram Explorer",
-    "Swift Warrior Bow",
-    "Explosive Blastsling"
+    "オセラムの冒険家",
+    "敏速の戦弓",
+    "爆発のブラストスリング"
    ],
    "weaponMods": [
     "クリティカル率",
@@ -26166,9 +26166,9 @@
    "name": "持久型サバイバー",
    "summary": "長期戦に備えたビルド。状況に応じて遠距離でも近距離でも戦えます。",
    "items": [
-    "Carja Shadow",
-    "Explosive Blastsling",
-    "Slicing Shredder Gauntlet"
+    "カージャの影",
+    "爆発のブラストスリング",
+    "断ち切りのシュレッダーガントレット"
    ],
    "weaponMods": [
     "剥離ダメージ",
@@ -26201,10 +26201,10 @@
    "name": "初めての味方機械",
    "summary": "機械をオーバーライドして戦力にしやすいビルド。スパイクスローワーで遠くから機械を倒す手助けもできます。",
    "items": [
-    "Nora Huntress",
-    "Utaru Whisperer",
-    "Impact Spike Thrower",
-    "Ropecaster"
+    "ノラの狩人",
+    "ウタルの静寂",
+    "衝撃のスパイクスローワー",
+    "ロープキャスター"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26237,10 +26237,10 @@
    "name": "長距離ステルス",
    "summary": "遠くから敵を排除するステルス中心のプレイ。見つかって敵が迫ったときは、トラップキャスターが頼りになります。",
    "items": [
-    "Nora Huntress",
-    "Utaru Whisperer",
-    "Knockdown Sharpshot Bow",
-    "Explosive Tripcaster"
+    "ノラの狩人",
+    "ウタルの静寂",
+    "膝折りの長弓",
+    "爆発のトラップキャスター"
    ],
    "weaponMods": [
     "剥離ダメージ",
@@ -26273,10 +26273,10 @@
    "name": "罠ハンター",
    "summary": "罠、食べ物の効果、属性蓄積を最大限に活かします。敵を走って罠に誘い込む必要があります。",
    "items": [
-    "Carja Wanderer",
-    "Forgefire Tripcaster",
-    "Explosive Tripcaster",
-    "Fire Hunter Bow"
+    "カージャの流浪人",
+    "フォージファイア・トラップキャスター",
+    "爆発のトラップキャスター",
+    "炎の狩人の弓"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26309,10 +26309,10 @@
    "name": "中距離ハンター",
    "summary": "中距離でとても強力。長弓か炎の弓で仕掛け、ボルトブラスターの連射で仕留めます。",
    "items": [
-    "Nora Sentinel",
-    "Pyre Hunter Bow",
-    "Cleaving Sharpshot Bow",
-    "Hammerburst Boltblaster"
+    "ノラの哨兵",
+    "火攻めの狩人の弓",
+    "切り裂きの長弓",
+    "槌撃のボルトブラスター"
    ],
    "weaponMods": [
     "炎ダメージ",
@@ -26351,10 +26351,10 @@
    "name": "コンボ強化の槍",
    "summary": "槍のダメージとコンボが伸びます。槍だけで足りない場面では、戦弓で弱点を突きます。",
    "items": [
-    "Oseram Wayfarer",
-    "Melee Warrior Bow",
-    "Acid Warrior Bow",
-    "Frostbite Warrior Bow"
+    "オセラムの旅人",
+    "近接の戦弓",
+    "酸の戦弓",
+    "氷結の戦弓"
    ],
    "weaponMods": [
     "クリティカル率",
@@ -26391,12 +26391,12 @@
    "cls": "survivor",
    "phase": "mid",
    "name": "爆発型サバイバー",
-   "summary": "近距離にも遠距離にも対応でき、生存力も高いビルド。ダメージはSiege Blastslingの爆発と、Ironeater と Icefireの属性蓄積で稼ぎます。",
+   "summary": "近距離にも遠距離にも対応でき、生存力も高いビルド。ダメージは制圧のブラストスリングの爆発と、鉄食いのシュレッダーガントレット と 氷炎のブラストスリングの属性蓄積で稼ぎます。",
    "items": [
-    "Carja Shadow",
-    "Icefire Blastsling",
-    "Ironeater Shredder Gauntlet",
-    "Siege Blastsling"
+    "カージャの影",
+    "氷炎のブラストスリング",
+    "鉄食いのシュレッダーガントレット",
+    "制圧のブラストスリング"
    ],
    "weaponMods": [
     "剥離ダメージ",
@@ -26434,9 +26434,9 @@
    "name": "強化した機械",
    "summary": "戦闘中に味方の機械を強化します。スパイクスローワーとロープキャスターで、あなたと味方が常に優位に立てます。",
    "items": [
-    "Tenakth Dragoon",
-    "Bellowblast Spike Thrower",
-    "Eventide Ropecaster"
+    "テナークスの竜機兵",
+    "岩盤砕きのスパイクスローワー",
+    "夕闇のロープキャスター"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26473,10 +26473,10 @@
    "name": "ステルス狙撃手",
    "summary": "序盤ビルドの強化版で、近づくよりも遠くから撃つことを重視します。囲まれたときはラディアルブラストとビームワイヤーで切り抜けられます。",
    "items": [
-    "Utaru Whisperer",
-    "Cleaving Sharpshot Bow",
-    "Exacting Sharpshot Bow",
-    "Beamwire Tripcaster"
+    "ウタルの静寂",
+    "切り裂きの長弓",
+    "精密の長弓",
+    "ビームワイヤー・トラップキャスター"
    ],
    "weaponMods": [
     "集中ダメージ",
@@ -26513,12 +26513,12 @@
    "name": "罠の達人",
    "summary": "序盤ビルドに近いものの、罠の種類が増え、踏みとどまって戦う選択肢も増えます。キャニスターロープキャスターに狩人の弓と戦弓を組み合わせるのが決め手です。",
    "items": [
-    "Carja Trader",
-    "Canister Ropecaster",
-    "Perimeter Tripcaster",
-    "Pyre Hunter Bow",
-    "Frost Hunter Bow",
-    "Shock Warrior Bow"
+    "カージャの商人",
+    "キャニスターロープキャスター",
+    "境界のトラップキャスター",
+    "火攻めの狩人の弓",
+    "氷の狩人の弓",
+    "雷の戦弓"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26556,12 +26556,12 @@
    "name": "完成形ハンター",
    "summary": "最も万能なビルド。ほぼすべての属性効果をカバーし、どの機械にも通用します。クリア後も使い続けるレジェンダリーの強化がおすすめです。",
    "items": [
-    "Tenakth Skirmisher",
-    "Nora Thunder Warrior",
-    "Marshal Hunter Bow",
-    "Death-Seeker's Shadow",
-    "Icestorm Boltblaster",
-    "The Blast Forge"
+    "テナークスの遊撃兵",
+    "ノラ族の雷",
+    "勇士の狩人の弓",
+    "宿怨の使者の影",
+    "氷嵐のボルトブラスター",
+    "ブラストフォージ"
    ],
    "weaponMods": [
     "即時燃焼率",
@@ -26594,11 +26594,11 @@
    "name": "全力の槍",
    "summary": "槍のダメージが最大級になり、近接と遠距離のコンボがそろい、強敵向けの属性効果も十分です。",
    "items": [
-    "Tenakth Marauder",
-    "Oseram Striker",
-    "Barrage Blastsling",
-    "Adhesive Warrior Bow",
-    "Firestorm Warrior Bow"
+    "テナークスの突撃兵",
+    "オセラムの義賊",
+    "弾幕のブラストスリング",
+    "粘着の戦弓",
+    "炎嵐の戦弓"
    ],
    "weaponMods": [
     "クリティカル率",
@@ -26630,12 +26630,12 @@
    "name": "攻め型・守り型サバイバー",
    "summary": "勇技によって2つの道があります。エレメンタルブーストなら攻め重視（属性蓄積と耐性が増加）、強靭やオーバーシールドなら守り重視です。",
    "items": [
-    "Tenakth Sky Climber",
-    "Tenakth Vanquisher",
-    "Ripsteel Shredder Gauntlet",
-    "Thunderbolt Shredder Gauntlet",
-    "Rampart Blastsling",
-    "Corrosive Blastsling"
+    "テナークスの空を飛びし者",
+    "テナークスの征服者",
+    "リップスティールのシュレッダーガントレット",
+    "雷電のシュレッダーガントレット",
+    "防壁のブラストスリング",
+    "腐食のブラストスリング"
    ],
    "weaponMods": [
     "長距離ダメージ",
@@ -26674,13 +26674,13 @@
    "cls": "machine-master",
    "phase": "late",
    "name": "機械の軍勢",
-   "summary": "味方の機械とスパイクスローワーの力を限界まで引き出します。鍵は武器の強化で、ダメージと状態異常で優位に立てます。最後まで使うので、Tenakth Tactician と Glowblastを強化しましょう。",
+   "summary": "味方の機械とスパイクスローワーの力を限界まで引き出します。鍵は武器の強化で、ダメージと状態異常で優位に立てます。最後まで使うので、テナークスの策士 と グロウブラストのスパイクスローワーを強化しましょう。",
    "items": [
-    "Tenakth Recon",
-    "Tenakth Tactician",
-    "Glowblast Spike Thrower",
-    "Vindicator Spike Thrower",
-    "Elite Ropecaster"
+    "テナークスの斥候",
+    "テナークスの策士",
+    "グロウブラストのスパイクスローワー",
+    "立証者のスパイクスローワー",
+    "ロープキャスター（精鋭）"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26713,11 +26713,11 @@
    "name": "精鋭ステルス",
    "summary": "終盤に入る時点で最高のステルスステータス。近距離の音なき攻撃より、長距離を重視します。最もレベルの高い勇技を選びましょう。",
    "items": [
-    "Nora Tracker",
-    "Utaru Winterweave",
-    "Glowblast Sharpshot Bow",
-    "Marshal Hunter Bow",
-    "Forgefall"
+    "ノラの追跡者",
+    "ウタルの雪編み",
+    "グロウブラストの長弓",
+    "勇士の狩人の弓",
+    "フォージフォール"
    ],
    "weaponMods": [
     "集中ダメージ",
@@ -26754,13 +26754,13 @@
    "name": "忍耐の罠師",
    "summary": "戦う前にいくつか罠を設置する必要があります。敵が1体なら、罠を置いて長弓で撃ち、誘い込みます。集団なら、1～2体を暴走させている間に罠を仕掛けます。",
    "items": [
-    "Carja Trader",
-    "Carja Stalker Elite",
-    "Perimeter Tripcaster",
-    "Delver Tripcaster",
-    "Death-Seeker's Shadow",
-    "Marshal Hunter Bow",
-    "Glowblast Sharpshot Bow"
+    "カージャの商人",
+    "カージャ・ストーカー（精鋭）",
+    "境界のトラップキャスター",
+    "発掘屋のトラップキャスター",
+    "宿怨の使者の影",
+    "勇士の狩人の弓",
+    "グロウブラストの長弓"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26792,12 +26792,12 @@
    "name": "伝説のハンター",
    "summary": "クリア後の最強ハンタービルド。近づく手段も倒す手段も増えます。狩人を終えたら、隠密ツリーを優先してステルスと音なきテイクダウンを加えましょう。",
    "items": [
-    "Nora Thunder Warrior",
-    "Marshal Hunter Bow",
-    "The Sun Scourge",
-    "Death-Seeker's Shadow",
-    "Icestorm Boltblaster",
-    "The Blast Forge"
+    "ノラ族の雷",
+    "勇士の狩人の弓",
+    "太陽の災い",
+    "宿怨の使者の影",
+    "氷嵐のボルトブラスター",
+    "ブラストフォージ"
    ],
    "weaponMods": [
     "雷ダメージ",
@@ -26838,11 +26838,11 @@
    "name": "容赦なき戦士",
    "summary": "槍のコンボと戦弓の矢をつなげ、近距離で畳みかけます。戦士を終えたら、生存ツリーで大胆に攻められます。",
    "items": [
-    "Oseram Artificer",
-    "Barrage Blastsling",
-    "Carja's Bane",
-    "Firestorm Warrior Bow",
-    "Wings of the Ten"
+    "オセラムの熟練工",
+    "弾幕のブラストスリング",
+    "カージャの破滅",
+    "炎嵐の戦弓",
+    "テンの翼"
    ],
    "weaponMods": [
     "クリティカル率",
@@ -26884,11 +26884,11 @@
    "name": "属性シュレッダー",
    "summary": "シュレッダーガントレットと属性武器が中心。シュレッダーをチャージできるぎりぎりまで近づき、属性ダメージを与えます。生存を終えたら、狩人を優先して遠くから戦いましょう。",
    "items": [
-    "Tenakth Vanquisher",
-    "Ancestor's Return",
-    "Thunderbolt Shredder Gauntlet",
-    "Wings of the Ten",
-    "Corrosive Blastsling"
+    "テナークスの征服者",
+    "始祖の帰還のガントレット",
+    "雷電のシュレッダーガントレット",
+    "テンの翼",
+    "腐食のブラストスリング"
    ],
    "weaponMods": [
     "長距離ダメージ",
@@ -26929,12 +26929,12 @@
    "name": "機械使い",
    "summary": "最強の戦闘機械と最強のスパイクスローワーで、オーバーライドした機械と一緒にオープンワールドを戦います。機械を終えたら、隠密ツリーで気づかれずに機械へ近づけます。",
    "items": [
-    "Tenakth Tactician",
-    "Glowblast Spike Thrower",
-    "The Skykiller",
-    "Elite Ropecaster",
-    "Forgefall",
-    "Marshal Hunter Bow"
+    "テナークスの策士",
+    "グロウブラストのスパイクスローワー",
+    "空殺し",
+    "ロープキャスター（精鋭）",
+    "フォージフォール",
+    "勇士の狩人の弓"
    ],
    "weaponMods": [
     "ダウン力",
@@ -26975,11 +26975,11 @@
    "name": "西部の亡霊",
    "summary": "ステルスで生きる人向け。武器は近距離より長距離寄りです。隠密を終えたら、狩人を加えて中距離戦に備えましょう。",
    "items": [
-    "Utaru Winterweave",
-    "Death-Seeker's Shadow",
-    "Marshal Hunter Bow",
-    "Forgefall",
-    "The Sun Scourge"
+    "ウタルの雪編み",
+    "宿怨の使者の影",
+    "勇士の狩人の弓",
+    "フォージフォール",
+    "太陽の災い"
    ],
    "weaponMods": [
     "集中ダメージ",
@@ -27020,12 +27020,12 @@
    "name": "致命の罠師",
    "summary": "最大級の機械でも倒せます。罠をまとめて設置し、誘い込んで弓で仕留めます。隠密ツリーなら、敵のすぐ近くでも気づかれずに罠を設置できます。",
    "items": [
-    "Carja Stalker Elite",
-    "Perimeter Tripcaster",
-    "Tinker's Pride",
-    "The Sun Scourge",
-    "Marshal Hunter Bow",
-    "Forgefall"
+    "カージャ・ストーカー（精鋭）",
+    "境界のトラップキャスター",
+    "鍛冶師の誇り",
+    "太陽の災い",
+    "勇士の狩人の弓",
+    "フォージフォール"
    ],
    "weaponMods": [
     "ダウン力",
@@ -27064,13 +27064,13 @@
    "cls": "hunter",
    "phase": "ngplus",
    "name": "長距離ハンター",
-   "summary": "集中射撃にはTears of the Land-godとIriv's Downfall、忍び寄るときはThe Emperor's Reignを使います。",
+   "summary": "集中射撃には大地の神の涙とイリヴの失脚、忍び寄るときは皇帝の治世を使います。",
    "items": [
-    "Nora Thunder Warrior",
-    "Tears of the Land-god",
-    "Iriv's Downfall",
-    "The Emperor's Reign",
-    "The Blast Forge"
+    "ノラ族の雷",
+    "大地の神の涙",
+    "イリヴの失脚",
+    "皇帝の治世",
+    "ブラストフォージ"
    ],
    "weaponMods": [
     "長距離ダメージ",
@@ -27106,13 +27106,13 @@
    "cls": "warrior",
    "phase": "ngplus",
    "name": "コンボ戦士",
-   "summary": "Quen Commanderでレゾネーターを強化。Eternal VengeanceRain of SparksThe Emperor's Reignが、ダウンと近接の追撃で畳みかけ、Eye of the Stormが飛行する敵をカバーします。",
+   "summary": "クエンの司令官でレゾネーターを強化。永遠の恨み火花の雨皇帝の治世が、ダウンと近接の追撃で畳みかけ、台風の目が飛行する敵をカバーします。",
    "items": [
-    "Quen Commander",
-    "Eye of the Storm",
-    "Rain of Sparks",
-    "The Emperor's Reign",
-    "Eternal Vengeance"
+    "クエンの司令官",
+    "台風の目",
+    "火花の雨",
+    "皇帝の治世",
+    "永遠の恨み"
    ],
    "weaponMods": [
     "近距離ダメージ",
@@ -27149,13 +27149,13 @@
    "cls": "survivor",
    "phase": "ngplus",
    "name": "嵐のシュレッダー",
-   "summary": "シュレッダーにはThe Final ChapterとAncestor's Return、遠距離で圧力をかけるにはDistant ThunderとLegacy's Reachを使います。",
+   "summary": "シュレッダーには終章のガントレットと始祖の帰還のガントレット、遠距離で圧力をかけるには遠雷のガントレットと遺産の手を使います。",
    "items": [
-    "Tenakth Vanquisher",
-    "The Final Chapter",
-    "Ancestor's Return",
-    "Distant Thunder",
-    "Legacy's Reach"
+    "テナークスの征服者",
+    "終章のガントレット",
+    "始祖の帰還のガントレット",
+    "遠雷のガントレット",
+    "遺産の手"
    ],
    "weaponMods": [
     "感電中の敵へのダメージ",
@@ -27191,13 +27191,13 @@
    "cls": "machine-master",
    "phase": "ngplus",
    "name": "西部の機械使い",
-   "summary": "DefianceとThe Tie That Bindsで機械を拘束して爆破し、オーバーライドした機械と一緒に戦います。",
+   "summary": "反抗と固い絆で機械を拘束して爆破し、オーバーライドした機械と一緒に戦います。",
    "items": [
-    "Tenakth Tactician",
-    "Defiance",
-    "Glowblast Spike Thrower",
-    "The Tie That Binds",
-    "Eye of the Storm"
+    "テナークスの策士",
+    "反抗",
+    "グロウブラストのスパイクスローワー",
+    "固い絆",
+    "台風の目"
    ],
    "weaponMods": [
     "複数敵ダメージ",
@@ -27233,13 +27233,13 @@
    "cls": "infiltrator",
    "phase": "ngplus",
    "name": "クエンの影",
-   "summary": "レベル5の Quen Marineで集中とスタミナの回復を得ます。Gravesinger's LamentとIriv's Downfallで影から仕留め、The Emperor's Reignで中距離をカバーします。",
+   "summary": "レベル5の クエンの海兵で集中とスタミナの回復を得ます。祈り手の嘆きとイリヴの失脚で影から仕留め、皇帝の治世で中距離をカバーします。",
    "items": [
-    "Quen Marine",
-    "The Emperor's Reign",
-    "Iriv's Downfall",
-    "Gravesinger's Lament",
-    "Death-Seeker's Shadow"
+    "クエンの海兵",
+    "皇帝の治世",
+    "イリヴの失脚",
+    "祈り手の嘆き",
+    "宿怨の使者の影"
    ],
    "weaponMods": [
     "ステルスダメージ",
@@ -27275,13 +27275,13 @@
    "cls": "trapper",
    "phase": "ngplus",
    "name": "完成形トラッパー",
-   "summary": "All-Mother's Blessingで罠に炎・雷・プラズマを加え、Tears of the Land-godとTinker's Prideで仕上げます。",
+   "summary": "大いなる母の祝福で罠に炎・雷・プラズマを加え、大地の神の涙と鍛冶師の誇りで仕上げます。",
    "items": [
-    "Carja Stalker Elite",
-    "All-Mother's Blessing",
-    "Tinker's Pride",
-    "Perimeter Tripcaster",
-    "Tears of the Land-god"
+    "カージャ・ストーカー（精鋭）",
+    "大いなる母の祝福",
+    "鍛冶師の誇り",
+    "境界のトラップキャスター",
+    "大地の神の涙"
    ],
    "weaponMods": [
     "継続ダメージ",
