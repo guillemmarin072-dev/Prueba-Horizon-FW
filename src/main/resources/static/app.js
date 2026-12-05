@@ -170,7 +170,7 @@
             skillsBlock)),
         b.phaseCode === 'ngplus'
           ? h('p', { class: 'build-source', text: 'Build propia: combina el catálogo de equipo de Game8 con los stats de las capturas del jugador. No es una build de Game8.' })
-          : h('p', { class: 'build-source' }, 'Fuente: ', h('a', { href: b.sourceUrl, target: '_blank', rel: 'noopener', text: 'Best Builds Guide de Game8' })));
+          : h('p', { class: 'build-source' }, 'Fuente: ', 'Best Builds Guide de Game8'));
     } catch (e) { showError(e.message); }
   }
 

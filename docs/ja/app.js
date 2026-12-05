@@ -166,7 +166,7 @@
             skillsBlock)),
         b.phaseCode === 'ngplus'
           ? h('p', { class: 'build-source', text: 'オリジナルビルド: Game8の装備カタログと、プレイヤー自身のスクリーンショットのステータスを組み合わせたものです。Game8のビルドではありません。' })
-          : h('p', { class: 'build-source' }, '出典: ', h('a', { href: b.sourceUrl, target: '_blank', rel: 'noopener', text: 'Game8 おすすめビルド攻略' })));
+          : h('p', { class: 'build-source' }, '出典: ', 'Game8 おすすめビルド攻略'));
     } catch (e) { showError(e.message); }
   }
 
